@@ -1,0 +1,185 @@
+{
+ "kernel": "rahulswt7/hydra-toolcall-evaluation-v7",
+ "elapsedSeconds": 11757,
+ "method": "v5's 9,155 GLM-5.3 rows plus 107 new Git wordings for sync, untracked and latest_files, each twice (train/build_toolcall_data_v7.py, 9,369 rows, SHA 7e25b45f...), then merged rank-16 LoRA (alpha 16, LR 2e-4), 400 updates, seed 20261128; weights 8e740a6a...",
+ "models": {
+  "candidate": "dfd76ee70c17873e730c7d0261e247247ff47ed1a38080a74f2b0c2cb05f0d54",
+  "v2": "6d6542c8afae866bfba847b993f8061627fd9e56ae208427b586f653f81410be"
+ },
+ "gateTolerance": 0.005,
+ "developmentGatesPass": false,
+ "failedGates": [
+  "git-original",
+  "git-extended",
+  "git-paraphrase",
+  "files-development"
+ ],
+ "heldOutAndSealedRun": false,
+ "gates": {
+  "candidate": {
+   "git-original": {
+    "tasks": 200,
+    "solved": 197
+   },
+   "git-extended": {
+    "tasks": 800,
+    "solved": 780
+   },
+   "git-paraphrase": {
+    "tasks": 800,
+    "solved": 781
+   },
+   "files-development": {
+    "tasks": 200,
+    "solved": 191
+   },
+   "read-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "test-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "os-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "test-extended": {
+    "tasks": 572,
+    "solved": 572
+   },
+   "os-extended": {
+    "tasks": 400,
+    "solved": 400
+   },
+   "test-dev2": {
+    "tasks": 1380,
+    "solved": 1380
+   }
+  },
+  "v2": {
+   "git-original": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "git-extended": {
+    "tasks": 800,
+    "solved": 800
+   },
+   "git-paraphrase": {
+    "tasks": 800,
+    "solved": 799
+   },
+   "files-development": {
+    "tasks": 200,
+    "solved": 193
+   },
+   "read-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "test-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "os-development": {
+    "tasks": 200,
+    "solved": 200
+   },
+   "test-extended": {
+    "tasks": 572,
+    "solved": 572
+   },
+   "os-extended": {
+    "tasks": 400,
+    "solved": 396
+   },
+   "test-dev2": {
+    "tasks": 1380,
+    "solved": 1380
+   }
+  }
+ },
+ "bfcl": {
+  "candidate": {
+   "non_live": {
+    "Non-Live Overall Acc": "48.79%",
+    "AST Summary": "48.79%",
+    "Simple AST": "55.67%",
+    "Python Simple AST": "71.00%",
+    "Java Simple AST": "48.00%",
+    "JavaScript Simple AST": "48.00%",
+    "Multiple AST": "64.50%",
+    "Parallel AST": "38.50%",
+    "Parallel Multiple AST": "36.50%",
+    "Irrelevance Detection": "95.42%"
+   },
+   "live": {
+    "Live Overall Acc": "50.63%",
+    "AST Summary": "50.63%",
+    "Python Simple AST": "54.65%",
+    "Python Multiple AST": "50.43%",
+    "Python Parallel AST": "43.75%",
+    "Python Parallel Multiple AST": "20.83%",
+    "Irrelevance Detection": "88.69%",
+    "Relevance Detection": "43.75%"
+   },
+   "multi_turn": {
+    "Multi Turn Overall Acc": "1.88%",
+    "Base": "4.00%",
+    "Miss Func": "0.00%",
+    "Miss Param": "1.00%",
+    "Long Context": "2.50%"
+   }
+  },
+  "v2": {
+   "non_live": {
+    "Non-Live Overall Acc": "74.37%",
+    "AST Summary": "74.37%",
+    "Simple AST": "61.50%",
+    "Python Simple AST": "83.50%",
+    "Java Simple AST": "57.00%",
+    "JavaScript Simple AST": "44.00%",
+    "Multiple AST": "81.50%",
+    "Parallel AST": "76.00%",
+    "Parallel Multiple AST": "78.50%",
+    "Irrelevance Detection": "40.42%"
+   },
+   "live": {
+    "Live Overall Acc": "65.80%",
+    "AST Summary": "65.80%",
+    "Python Simple AST": "65.12%",
+    "Python Multiple AST": "66.29%",
+    "Python Parallel AST": "75.00%",
+    "Python Parallel Multiple AST": "45.83%",
+    "Irrelevance Detection": "27.38%",
+    "Relevance Detection": "93.75%"
+   },
+   "multi_turn": {
+    "Multi Turn Overall Acc": "4.00%",
+    "Base": "7.00%",
+    "Miss Func": "2.50%",
+    "Miss Param": "3.00%",
+    "Long Context": "3.50%"
+   }
+  }
+ },
+ "lmEvalCandidate": {
+  "mmlu": 49.41,
+  "arc_challenge_acc_norm": 37.8,
+  "hellaswag_acc_norm": 49.17,
+  "gsm8k_flexible": 44.88,
+  "gsm8k_strict": 44.43,
+  "ifeval_prompt_strict": 50.46
+ },
+ "lmEvalV2Published": {
+  "mmlu": 49.23,
+  "arc_challenge_acc_norm": 38.31,
+  "hellaswag_acc_norm": 49.89,
+  "gsm8k_flexible": 44.12,
+  "gsm8k_strict": 43.9,
+  "ifeval_prompt_strict": 54.16
+ },
+ "verdict": "rejected"
+}

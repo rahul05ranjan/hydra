@@ -27,12 +27,16 @@ load_dotenv(ROOT / '.env')
 # wordings for the three intents v5 missed (train/build_toolcall_data_v7.py).
 # v5s2 and v5s3 repeat v5 exactly (its saved mix, 4e3e6556..., and recipe) with only the sample seed changed,
 # to measure run-to-run variance: v5 and v7 drew near-identical rows yet behaved very differently.
+# v8, v8s2 and v8s3 train the prebuilt v8 mix (train/build_toolcall_data_v8.py: v5's rows plus parallel calls and
+# short single calls) with v5's recipe on three seeds, since one run per mix cannot judge a mix. The mix is about
+# 1.22 times v5's, so 490 updates keep the Git and chat rows seen about as often as in v5.
 RUN = os.environ.get('HYDRA_TOOLCALL_RUN', 'v1')
 SUFFIX = '' if RUN == 'v1' else f'-{RUN}'
-LORA = RUN in ('v4', 'v5', 'v6', 'v7', 'v5s2', 'v5s3')
+LORA = RUN in ('v4', 'v5', 'v6', 'v7', 'v5s2', 'v5s3', 'v8', 'v8s2', 'v8s3')
 DATA = ROOT / {'v1': 'train/data-toolcall', 'v2': 'train/data-toolcall-v2', 'v3': 'train/data-toolcall-v3',
                'v4': 'train/data-toolcall-v3', 'v5': 'train/data-toolcall-v5', 'v6': 'train/data-toolcall-v6',
-               'v7': 'train/data-toolcall-v7', 'v5s2': 'train/data-toolcall-v5', 'v5s3': 'train/data-toolcall-v5'}[RUN]
+               'v7': 'train/data-toolcall-v7', 'v5s2': 'train/data-toolcall-v5', 'v5s3': 'train/data-toolcall-v5',
+               'v8': 'train/data-toolcall-v8', 'v8s2': 'train/data-toolcall-v8', 'v8s3': 'train/data-toolcall-v8'}[RUN]
 STAGE = Path.home() / f'.hydra/kaggle-toolcall{SUFFIX}'
 RESULT = Path.home() / f'.hydra/build/toolcall-candidate{SUFFIX}'
 USER = os.environ.get('KAGGLE_USERNAME', '')
@@ -43,10 +47,11 @@ V2 = Path.home() / '.hydra/build/bench-models/hydra-nano-v2'
 # on it in the same job. About 6,000 GLM questions give about three times v3's rows, so v5 takes 400 updates.
 BUILD = RUN == 'v5'
 PLAN = {'heads': 'git,toolcall' if RUN == 'v1' else 'git,toolcall,chat',
-        'steps': 400 if RUN in ('v5', 'v6', 'v7', 'v5s2', 'v5s3') else 200, 'accumulation': 8,
+        'steps': 490 if RUN in ('v8', 'v8s2', 'v8s3') else 400 if RUN in ('v5', 'v6', 'v7', 'v5s2', 'v5s3') else 200, 'accumulation': 8,
         'learningRate': 1e-4 if RUN == 'v6' else 2e-4 if LORA else 2e-6, 'initialScale': 128, 'maxLength': 2048,
         'sampleSeed': {'v1': 20261017, 'v2': 20261018, 'v3': 20261019, 'v4': 20261019, 'v5': 20261126,
-                       'v6': 20261127, 'v7': 20261128, 'v5s2': 20261129, 'v5s3': 20261130}[RUN], 'trainerSeconds': 7200,
+                       'v6': 20261127, 'v7': 20261128, 'v5s2': 20261129, 'v5s3': 20261130,
+                       'v8': 20261204, 'v8s2': 20261205, 'v8s3': 20261206}[RUN], 'trainerSeconds': 7200,
         'kernelTimeoutSeconds': 9 * 3600 if BUILD else 3 * 3600,
         'checkpoint': {'repo': 'rahul05ranjan/hydra-nano-git', 'revision': '8129125fad1c664bbb58ebd3238f6598c879eb23'},
         **({'method': 'lora', 'loraRank': 16, 'loraAlpha': 16} if LORA else {}),

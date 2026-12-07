@@ -138,7 +138,8 @@ test('each tool hook answers in its own protocol', () => {
   assert.deepEqual(JSON.parse(hook('cursor', 'not json')), { permission: 'allow' });
   const guide = JSON.parse(execFileSync(process.execPath, [path.join(SCRIPTS, 'hooks', 'session-guide.mjs'), '--format', 'cursor'],
     { input: '{}', env: { ...process.env, HYDRA_HOME: home } }).toString());
-  assert.match(guide.additional_context, /hydra_git/);
+  assert.match(guide.additional_context, /hydra_os/);
+  assert.doesNotMatch(guide.additional_context, /hydra_git/);
 });
 
 test('the OpenCode plugin stops a test run and lets other commands through', async () => {

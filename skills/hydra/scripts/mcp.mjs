@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Hydra as an MCP server (stdio, JSON-RPC 2.0, one message per line), for any coding tool that
 // speaks MCP: Codex, Cursor, OpenCode, Gemini CLI, Antigravity and others. The tools are where Hydra
-// pays: git history, test/build runs, OS inspection and recall from the project's notes, plus the
+// pays: test/build runs, OS inspection, recall from the project's notes and git questions, plus the
 // refactoring helpers the user asks for by name. Reading and searching source stay with
 // the agent's own tools (forced delegation measured +72% tokens). Each tool runs the Hydra CLI in a
 // child process, so heads stay read-only, the model never writes a command, and every call lands in
@@ -20,10 +20,10 @@ const VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const RUN_TIMEOUT_MS = 30 * 60_000;
 
 const INSTRUCTIONS = 'Hydra runs noisy read-only commands on a small local model and returns only the lines that matter. '
-  + 'Use hydra_git for git history, diff, blame and "what changed" questions instead of reading git log or git diff output. '
   + 'Use hydra_run for test and build commands; it returns failing tests, assertion diffs and locations, or a short pass summary. '
+  + 'Use hydra_os for listening ports, processes, disk and memory instead of reading ps, lsof or df output. '
   + 'Use hydra_recall to find what the project\'s markdown notes say about a question instead of reading a long notes file whole. '
-  + 'Keep using your own tools to read and search source files; Hydra does not save tokens there.';
+  + 'Keep using your own tools for git and for reading and searching source files; Hydra rarely saves tokens there.';
 
 const cwdProperty = { type: 'string', description: 'Absolute path of the repository or project to work in, inside the folders this client opened. Defaults to the server\'s working directory.' };
 

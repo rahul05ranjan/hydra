@@ -1,11 +1,11 @@
 ---
 name: hydra
-description: Run test and build commands, git history/diff/blame questions, and machine inspections (ports, processes, disk) through hydra, a local model that returns only the lines that matter. Use before running npm test, pytest, cargo test, tsc or a build, before reading git log, diff, show or blame output, and before ps, lsof or df dumps.
+description: Run test and build commands and machine inspections (ports, processes, disk) through hydra, a local model that returns only the lines that matter. Use before running npm test, pytest, cargo test, tsc or a build, and before ps, lsof or df dumps.
 ---
 
 # Hydra
 
-`hydra` runs a noisy read-only command on this machine and prints only the lines that answer the question; the raw output stays out of your context. It pays off where output is long and mostly noise: test and build logs, git history and diffs, process and port listings.
+`hydra` runs a noisy read-only command on this machine and prints only the lines that answer the question; the raw output stays out of your context. It pays off where output is long and mostly noise: test and build logs, process and port listings.
 
 ## Call it
 
@@ -13,7 +13,6 @@ From the repository the question is about:
 
 ```
 node scripts/hydra.mjs run -- <test or build command...>
-node scripts/hydra.mjs ask --head git "<question>"
 node scripts/hydra.mjs os [question...]
 node scripts/hydra.mjs recall "<question>"
 ```
@@ -21,11 +20,10 @@ node scripts/hydra.mjs recall "<question>"
 `scripts/` is in this skill's directory.
 
 - **Tests and builds:** `run --` executes the command and returns the failing tests, assertion diffs and source locations with the exit code, or a short pass summary. A run you already cut to a few lines yourself (`| tail -n 20`) gains nothing from Hydra.
-- **Git:** ask one full question per call and name the file, branch, commit or author when you know it; the model may only use a path, revision or name that appears in your question. A short check such as `git status --short` is cheaper to run yourself.
 - **Machine:** ports, processes, disk, memory, system info and environment variables, with secret-looking names and values withheld.
 - **Project notes:** `recall` returns the lines of this repository's markdown notes (tracker, decisions, logs, docs) that answer the question, verbatim under `file:line`, newer notes first. Use it before reading a long notes file whole. It needs the optional embedding model; if it says `hydra embed install`, read the file yourself and leave the download to the user.
 
-Read and search source files with your own tools: a measured trial found routing that work through Hydra cost 72% more tokens. Hydra also has `search`, `read`, `smell`, `refactor` and `design` commands (`node scripts/hydra.mjs` with no arguments lists them) for when the user asks for them.
+Read and search source files with your own tools: a measured trial found routing that work through Hydra cost 72% more tokens. Run git yourself too: in real use the git head rarely beat plain git output. When the user asks for it, `ask --head git "<question>"` answers one full question per call; name the file, branch, commit or author, since the model may only use a path, revision or name that appears in the question. Hydra also has `search`, `read`, `smell`, `refactor` and `design` commands (`node scripts/hydra.mjs` with no arguments lists them) for when the user asks for them.
 
 ## What it answers
 

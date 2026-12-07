@@ -108,7 +108,8 @@ test('the server answers the MCP handshake, lists tools and runs commands', asyn
   const init = await server.request('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'fixture-client', version: '1' } });
   assert.equal(init.result.protocolVersion, '2025-06-18');
   assert.equal(init.result.serverInfo.name, 'hydra');
-  assert.match(init.result.instructions, /hydra_git/);
+  assert.match(init.result.instructions, /hydra_os/);
+  assert.doesNotMatch(init.result.instructions, /hydra_git/);
   server.notify('notifications/initialized');
 
   const { result: { tools } } = await server.request('tools/list', {});

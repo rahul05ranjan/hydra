@@ -9,13 +9,13 @@ import { record } from '../lib/ledger.mjs';
 const hydra = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'hydra.mjs');
 const flag = process.argv.indexOf('--format');
 const format = flag >= 0 ? process.argv[flag + 1] : 'claude';
-const mcp = format === 'claude' ? '' : ' (or the hydra_git / hydra_run MCP tools)';
+// Git is not steered here: in real use the git head was rarely called and cost more than raw git when it was
+// (IMPROVEMENTS.md, 2026-12-07). The head and hydra_git stay available for agents or users who ask for them.
+const mcp = format === 'claude' ? '' : ' (or the hydra_run / hydra_os MCP tools)';
 const guide = `Hydra is installed: it runs noisy read-only commands on a small local model and returns only the lines that matter.\n` +
-  `- For git history, diff, blame or "what changed" questions, first run: node "${hydra}" ask --head git "<question>"${mcp} ` +
-  `from the repository, instead of reading git log, git diff or git show output yourself. Use plain git for writes ` +
-  `and for short checks such as git status --short.\n` +
-  `- A hook sends test and build runs through: node "${hydra}" run -- <command>\n` +
-  `- Keep using your own file reading and search for source files; Hydra does not save tokens there.`;
+  `- A hook sends test and build runs through: node "${hydra}" run -- <command>${mcp}\n` +
+  `- For ports, processes, disk or memory, run: node "${hydra}" os "<question>" instead of reading ps, lsof or df output yourself.\n` +
+  `- Keep using your own tools for git and for reading and searching source files.`;
 
 let input = '';
 process.stdin.on('data', chunk => { input += chunk; }).on('end', () => {

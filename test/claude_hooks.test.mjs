@@ -92,7 +92,8 @@ test('the hook scripts answer Claude Code in its hook format', () => {
   assert.equal(run('route-tests.mjs', JSON.stringify({ tool_name: 'Bash', tool_input: { command: 'git status' } })), '');
   const guide = JSON.parse(run('session-guide.mjs', '{}'));
   assert.equal(guide.hookSpecificOutput.hookEventName, 'SessionStart');
-  assert.match(guide.hookSpecificOutput.additionalContext, /ask --head git/);
+  assert.match(guide.hookSpecificOutput.additionalContext, /hydra\.mjs" os /);
+  assert.doesNotMatch(guide.hookSpecificOutput.additionalContext, /ask --head git/);
   run('route-tests.mjs', JSON.stringify({ session_id: 's1', tool_name: 'Bash', tool_input: { command: 'HYDRA_RAW=1 npm test' } }));
   assert.equal(run('route-tests.mjs', JSON.stringify({ session_id: 's1', tool_name: 'Bash', tool_input: { command: 'npm test 2>&1 | tail -15' } })), '');
   const ledger = readFileSync(path.join(home, 'ledger.jsonl'), 'utf8').trim().split('\n').map(line => JSON.parse(line));

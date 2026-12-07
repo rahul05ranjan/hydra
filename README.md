@@ -48,7 +48,7 @@ hydra doctor
 
 | Tool | How Hydra joins | Status |
 |---|---|---|
-| **Claude Code** | Skill + hooks that route test/build runs and git questions | Tested |
+| **Claude Code** | Skill + hooks that route test/build runs and machine inspections | Tested |
 | **Codex** | Skill + MCP server + `PreToolUse` hook | MCP listed by Codex; trust the hook with `/hooks` |
 | **OpenCode** | MCP server + plugin | MCP connects |
 | **Cursor** | MCP server + `beforeShellExecution` hook | Preview |
@@ -69,7 +69,7 @@ Hydra never overwrites your settings. Every file it edits is backed up once as `
 | **read** | `hydra read src/server.ts handleRequest` | One symbol, a line range or an outline |
 | **files** | `hydra search parseConfig` | Definition-ranked matches |
 
-Through MCP, Hydra offers the three where it pays most: `hydra_git`, `hydra_run` and `hydra_os`, plus `hydra_recall`, which returns the lines of the project's markdown notes that answer a question (it needs the optional embedding model, `hydra embed install`).
+Through MCP, Hydra offers `hydra_run` and `hydra_os`, where it pays most, `hydra_git` for when a git question is asked of it (agents are no longer steered to it: in real use plain git was cheaper), and `hydra_recall`, which returns the lines of the project's markdown notes that answer a question (it needs the optional embedding model, `hydra embed install`).
 
 ## Benchmarks
 

@@ -1,16 +1,16 @@
 {
   "active": false,
   "suite": "git_dev",
-  "model": "toolcall-v8",
+  "model": "toolcall-v2-plus-v8s3-zero",
   "total": 800,
   "completed": 800,
-  "planCount": 796,
-  "evidenceCount": 796,
-  "solvedCount": 796,
-  "rawTokens": 101141,
-  "returnedTokens": 69861,
-  "startedAt": 1796660800144,
-  "updatedAt": 1796660861938,
+  "planCount": 800,
+  "evidenceCount": 800,
+  "solvedCount": 800,
+  "rawTokens": 103883,
+  "returnedTokens": 71208,
+  "startedAt": 1796661383901,
+  "updatedAt": 1796661456116,
   "history": [
     {
       "step": 2,
@@ -30,8 +30,8 @@
       "step": 6,
       "planPct": 100,
       "solvedPct": 100,
-      "rawTokens": 405,
-      "returnedTokens": 437
+      "rawTokens": 413,
+      "returnedTokens": 446
     },
     {
       "step": 8,
@@ -44,2773 +44,2773 @@
       "step": 10,
       "planPct": 100,
       "solvedPct": 100,
-      "rawTokens": 1285,
-      "returnedTokens": 803
+      "rawTokens": 1243,
+      "returnedTokens": 747
     },
     {
       "step": 12,
       "planPct": 100,
       "solvedPct": 100,
-      "rawTokens": 1443,
-      "returnedTokens": 973
+      "rawTokens": 1366,
+      "returnedTokens": 895
     },
     {
       "step": 14,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 1530,
-      "returnedTokens": 1085
+      "returnedTokens": 1076
     },
     {
       "step": 16,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 1644,
-      "returnedTokens": 1214
+      "returnedTokens": 1205
     },
     {
       "step": 18,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 1952,
-      "returnedTokens": 1533
+      "returnedTokens": 1524
     },
     {
       "step": 20,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 2002,
-      "returnedTokens": 1595
+      "returnedTokens": 1586
     },
     {
       "step": 22,
       "planPct": 100,
       "solvedPct": 100,
-      "rawTokens": 2255,
-      "returnedTokens": 1655
+      "rawTokens": 2060,
+      "returnedTokens": 1658
     },
     {
       "step": 24,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 2313,
-      "returnedTokens": 1727
+      "returnedTokens": 1718
     },
     {
       "step": 26,
       "planPct": 100,
       "solvedPct": 100,
-      "rawTokens": 2433,
-      "returnedTokens": 1856
+      "rawTokens": 2410,
+      "returnedTokens": 1829
     },
     {
       "step": 28,
       "planPct": 100,
       "solvedPct": 100,
       "rawTokens": 2628,
-      "returnedTokens": 2064
+      "returnedTokens": 2055
     },
     {
       "step": 30,
-      "planPct": 96.7,
-      "solvedPct": 96.7,
-      "rawTokens": 3599,
-      "returnedTokens": 2189
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 3642,
+      "returnedTokens": 2218
     },
     {
       "step": 32,
-      "planPct": 96.9,
-      "solvedPct": 96.9,
-      "rawTokens": 3734,
-      "returnedTokens": 2345
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 3813,
+      "returnedTokens": 2413
     },
     {
       "step": 34,
-      "planPct": 97.1,
-      "solvedPct": 97.1,
-      "rawTokens": 4267,
-      "returnedTokens": 2897
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 4448,
+      "returnedTokens": 3061
     },
     {
       "step": 36,
-      "planPct": 97.2,
-      "solvedPct": 97.2,
-      "rawTokens": 4387,
-      "returnedTokens": 3025
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 4699,
+      "returnedTokens": 3327
     },
     {
       "step": 38,
-      "planPct": 97.4,
-      "solvedPct": 97.4,
-      "rawTokens": 4632,
-      "returnedTokens": 3286
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 4813,
+      "returnedTokens": 3450
     },
     {
       "step": 40,
-      "planPct": 97.5,
-      "solvedPct": 97.5,
-      "rawTokens": 4682,
-      "returnedTokens": 3349
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 4863,
+      "returnedTokens": 3513
     },
     {
       "step": 42,
-      "planPct": 97.6,
-      "solvedPct": 97.6,
-      "rawTokens": 4990,
-      "returnedTokens": 3676
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 5373,
+      "returnedTokens": 3573
     },
     {
       "step": 44,
-      "planPct": 95.5,
-      "solvedPct": 95.5,
-      "rawTokens": 5398,
-      "returnedTokens": 4106
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 5767,
+      "returnedTokens": 3989
     },
     {
       "step": 46,
-      "planPct": 95.7,
-      "solvedPct": 95.7,
-      "rawTokens": 5481,
-      "returnedTokens": 4197
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 5850,
+      "returnedTokens": 4080
     },
     {
       "step": 48,
-      "planPct": 95.8,
-      "solvedPct": 95.8,
-      "rawTokens": 5699,
-      "returnedTokens": 4426
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 6068,
+      "returnedTokens": 4309
     },
     {
       "step": 50,
-      "planPct": 96,
-      "solvedPct": 96,
-      "rawTokens": 6941,
-      "returnedTokens": 4797
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 7310,
+      "returnedTokens": 4671
     },
     {
       "step": 52,
-      "planPct": 96.2,
-      "solvedPct": 96.2,
-      "rawTokens": 7162,
-      "returnedTokens": 5042
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 7577,
+      "returnedTokens": 4951
     },
     {
       "step": 54,
-      "planPct": 96.3,
-      "solvedPct": 96.3,
-      "rawTokens": 7313,
-      "returnedTokens": 5208
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 7682,
+      "returnedTokens": 5082
     },
     {
       "step": 56,
-      "planPct": 96.4,
-      "solvedPct": 96.4,
-      "rawTokens": 7913,
-      "returnedTokens": 5826
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 7791,
+      "returnedTokens": 5206
     },
     {
       "step": 58,
-      "planPct": 96.6,
-      "solvedPct": 96.6,
-      "rawTokens": 7957,
-      "returnedTokens": 5878
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 8407,
+      "returnedTokens": 5834
     },
     {
       "step": 60,
-      "planPct": 96.7,
-      "solvedPct": 96.7,
-      "rawTokens": 8116,
-      "returnedTokens": 6050
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 8485,
+      "returnedTokens": 5924
     },
     {
       "step": 62,
-      "planPct": 96.8,
-      "solvedPct": 96.8,
-      "rawTokens": 8518,
-      "returnedTokens": 6120
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 8887,
+      "returnedTokens": 5994
     },
     {
       "step": 64,
-      "planPct": 96.9,
-      "solvedPct": 96.9,
-      "rawTokens": 8651,
-      "returnedTokens": 6265
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 9020,
+      "returnedTokens": 6139
     },
     {
       "step": 66,
-      "planPct": 97,
-      "solvedPct": 97,
-      "rawTokens": 8787,
-      "returnedTokens": 6419
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 9241,
+      "returnedTokens": 6377
     },
     {
       "step": 68,
-      "planPct": 97.1,
-      "solvedPct": 97.1,
-      "rawTokens": 9520,
-      "returnedTokens": 6589
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 9532,
+      "returnedTokens": 6576
     },
     {
       "step": 70,
-      "planPct": 97.1,
-      "solvedPct": 97.1,
-      "rawTokens": 9828,
-      "returnedTokens": 6843
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 10282,
+      "returnedTokens": 6769
     },
     {
       "step": 72,
-      "planPct": 97.2,
-      "solvedPct": 97.2,
-      "rawTokens": 10000,
-      "returnedTokens": 7036
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 10401,
+      "returnedTokens": 6911
     },
     {
       "step": 74,
-      "planPct": 97.3,
-      "solvedPct": 97.3,
-      "rawTokens": 10231,
-      "returnedTokens": 7287
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 10576,
+      "returnedTokens": 7101
     },
     {
       "step": 76,
-      "planPct": 97.4,
-      "solvedPct": 97.4,
-      "rawTokens": 10426,
-      "returnedTokens": 7496
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 10880,
+      "returnedTokens": 7422
     },
     {
       "step": 78,
-      "planPct": 97.4,
-      "solvedPct": 97.4,
-      "rawTokens": 10574,
-      "returnedTokens": 7653
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 11018,
+      "returnedTokens": 7569
     },
     {
       "step": 80,
-      "planPct": 97.5,
-      "solvedPct": 97.5,
-      "rawTokens": 11202,
-      "returnedTokens": 7693
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 11070,
+      "returnedTokens": 7632
     },
     {
       "step": 82,
-      "planPct": 97.6,
-      "solvedPct": 97.6,
-      "rawTokens": 11260,
-      "returnedTokens": 7765
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 11714,
+      "returnedTokens": 7691
     },
     {
       "step": 84,
-      "planPct": 97.6,
-      "solvedPct": 97.6,
-      "rawTokens": 11318,
-      "returnedTokens": 7837
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 11772,
+      "returnedTokens": 7763
     },
     {
       "step": 86,
-      "planPct": 97.7,
-      "solvedPct": 97.7,
-      "rawTokens": 11439,
-      "returnedTokens": 7974
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 11936,
+      "returnedTokens": 7940
     },
     {
       "step": 88,
-      "planPct": 97.7,
-      "solvedPct": 97.7,
-      "rawTokens": 11622,
-      "returnedTokens": 8169
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 12329,
+      "returnedTokens": 8348
     },
     {
       "step": 90,
-      "planPct": 97.8,
-      "solvedPct": 97.8,
-      "rawTokens": 12547,
-      "returnedTokens": 8378
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 13254,
+      "returnedTokens": 8557
     },
     {
       "step": 92,
-      "planPct": 97.8,
-      "solvedPct": 97.8,
-      "rawTokens": 12700,
-      "returnedTokens": 8558
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 13401,
+      "returnedTokens": 8730
     },
     {
       "step": 94,
-      "planPct": 97.9,
-      "solvedPct": 97.9,
-      "rawTokens": 13040,
-      "returnedTokens": 8917
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 13747,
+      "returnedTokens": 9096
     },
     {
       "step": 96,
-      "planPct": 97.9,
-      "solvedPct": 97.9,
-      "rawTokens": 13270,
-      "returnedTokens": 9162
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 13977,
+      "returnedTokens": 9341
     },
     {
       "step": 98,
-      "planPct": 98,
-      "solvedPct": 98,
-      "rawTokens": 13385,
-      "returnedTokens": 9285
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 14092,
+      "returnedTokens": 9464
     },
     {
       "step": 100,
-      "planPct": 98,
-      "solvedPct": 98,
-      "rawTokens": 13441,
-      "returnedTokens": 9353
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 14493,
+      "returnedTokens": 9518
     },
     {
       "step": 102,
-      "planPct": 98,
-      "solvedPct": 98,
-      "rawTokens": 13894,
-      "returnedTokens": 9466
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 14601,
+      "returnedTokens": 9645
     },
     {
       "step": 104,
-      "planPct": 98.1,
-      "solvedPct": 98.1,
-      "rawTokens": 14096,
-      "returnedTokens": 9679
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 14803,
+      "returnedTokens": 9858
     },
     {
       "step": 106,
-      "planPct": 98.1,
-      "solvedPct": 98.1,
-      "rawTokens": 14290,
-      "returnedTokens": 9881
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 14978,
+      "returnedTokens": 10047
     },
     {
       "step": 108,
-      "planPct": 98.1,
-      "solvedPct": 98.1,
-      "rawTokens": 14454,
-      "returnedTokens": 10058
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 15161,
+      "returnedTokens": 10237
     },
     {
       "step": 110,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 15170,
-      "returnedTokens": 10203
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 15983,
+      "returnedTokens": 10486
     },
     {
       "step": 112,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 15464,
-      "returnedTokens": 10506
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 16171,
+      "returnedTokens": 10685
     },
     {
       "step": 114,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 15529,
-      "returnedTokens": 10598
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 16236,
+      "returnedTokens": 10777
     },
     {
       "step": 116,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 15877,
-      "returnedTokens": 10963
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 16584,
+      "returnedTokens": 11142
     },
     {
       "step": 118,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 16010,
-      "returnedTokens": 11104
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 16717,
+      "returnedTokens": 11283
     },
     {
       "step": 120,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 16060,
-      "returnedTokens": 11166
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 16767,
+      "returnedTokens": 11345
     },
     {
       "step": 122,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 16518,
-      "returnedTokens": 11246
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 17225,
+      "returnedTokens": 11425
     },
     {
       "step": 124,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 16618,
-      "returnedTokens": 11358
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 17388,
+      "returnedTokens": 11599
     },
     {
       "step": 126,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 16848,
-      "returnedTokens": 11595
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 17555,
+      "returnedTokens": 11774
     },
     {
       "step": 128,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 16967,
-      "returnedTokens": 11724
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 17674,
+      "returnedTokens": 11903
     },
     {
       "step": 130,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 17807,
-      "returnedTokens": 11889
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 18514,
+      "returnedTokens": 12068
     },
     {
       "step": 132,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 18003,
-      "returnedTokens": 12099
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 18634,
+      "returnedTokens": 12211
     },
     {
       "step": 134,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 18072,
-      "returnedTokens": 12192
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 18779,
+      "returnedTokens": 12371
     },
     {
       "step": 136,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 18495,
-      "returnedTokens": 12633
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19202,
+      "returnedTokens": 12812
     },
     {
       "step": 138,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 18625,
-      "returnedTokens": 12772
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19332,
+      "returnedTokens": 12951
     },
     {
       "step": 140,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 18698,
-      "returnedTokens": 12857
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19405,
+      "returnedTokens": 13036
     },
     {
       "step": 142,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 19050,
-      "returnedTokens": 12922
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19757,
+      "returnedTokens": 13101
     },
     {
       "step": 144,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 19108,
-      "returnedTokens": 12994
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19815,
+      "returnedTokens": 13173
     },
     {
       "step": 146,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 19285,
-      "returnedTokens": 13180
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 19992,
+      "returnedTokens": 13359
     },
     {
       "step": 148,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 19509,
-      "returnedTokens": 13417
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 20216,
+      "returnedTokens": 13596
     },
     {
       "step": 150,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 20203,
-      "returnedTokens": 13572
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 20896,
+      "returnedTokens": 13737
     },
     {
       "step": 152,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 20241,
-      "returnedTokens": 13636
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 21000,
+      "returnedTokens": 13864
     },
     {
       "step": 154,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 20573,
-      "returnedTokens": 13983
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 21123,
+      "returnedTokens": 14003
     },
     {
       "step": 156,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 20794,
-      "returnedTokens": 14219
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 21501,
+      "returnedTokens": 14398
     },
     {
       "step": 158,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 20924,
-      "returnedTokens": 14357
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 21631,
+      "returnedTokens": 14536
     },
     {
       "step": 160,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 20964,
-      "returnedTokens": 14410
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 21671,
+      "returnedTokens": 14589
     },
     {
       "step": 162,
-      "planPct": 98.1,
-      "solvedPct": 98.1,
-      "rawTokens": 21288,
-      "returnedTokens": 14753
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 22058,
+      "returnedTokens": 14640
     },
     {
       "step": 164,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 21649,
-      "returnedTokens": 15137
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 22419,
+      "returnedTokens": 15024
     },
     {
       "step": 166,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 21768,
-      "returnedTokens": 15265
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 22538,
+      "returnedTokens": 15152
     },
     {
       "step": 168,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 22226,
-      "returnedTokens": 15405
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 22761,
+      "returnedTokens": 15386
     },
     {
       "step": 170,
-      "planPct": 98.2,
-      "solvedPct": 98.2,
-      "rawTokens": 22410,
-      "returnedTokens": 15600
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23194,
+      "returnedTokens": 15501
     },
     {
       "step": 172,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 22590,
-      "returnedTokens": 15792
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23360,
+      "returnedTokens": 15679
     },
     {
       "step": 174,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 22637,
-      "returnedTokens": 15861
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23407,
+      "returnedTokens": 15748
     },
     {
       "step": 176,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 22821,
-      "returnedTokens": 16063
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23604,
+      "returnedTokens": 15961
     },
     {
       "step": 178,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 22931,
-      "returnedTokens": 16182
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23701,
+      "returnedTokens": 16069
     },
     {
       "step": 180,
-      "planPct": 98.3,
-      "solvedPct": 98.3,
-      "rawTokens": 22981,
-      "returnedTokens": 16243
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23751,
+      "returnedTokens": 16130
     },
     {
       "step": 182,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 23137,
-      "returnedTokens": 16302
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 23907,
+      "returnedTokens": 16189
     },
     {
       "step": 184,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 23262,
-      "returnedTokens": 16437
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 24032,
+      "returnedTokens": 16324
     },
     {
       "step": 186,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 23363,
-      "returnedTokens": 16552
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 24125,
+      "returnedTokens": 16426
     },
     {
       "step": 188,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 23475,
-      "returnedTokens": 16671
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 24322,
+      "returnedTokens": 16635
     },
     {
       "step": 190,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 24623,
-      "returnedTokens": 16889
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 25470,
+      "returnedTokens": 16853
     },
     {
       "step": 192,
-      "planPct": 98.4,
-      "solvedPct": 98.4,
-      "rawTokens": 24776,
-      "returnedTokens": 17062
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 25623,
+      "returnedTokens": 17026
     },
     {
       "step": 194,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 24899,
-      "returnedTokens": 17200
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 25746,
+      "returnedTokens": 17164
     },
     {
       "step": 196,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 25478,
-      "returnedTokens": 17797
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 26325,
+      "returnedTokens": 17761
     },
     {
       "step": 198,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 25621,
-      "returnedTokens": 17948
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 26468,
+      "returnedTokens": 17912
     },
     {
       "step": 200,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 25676,
-      "returnedTokens": 18016
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 26523,
+      "returnedTokens": 17980
     },
     {
       "step": 202,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 26272,
-      "returnedTokens": 18080
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 27119,
+      "returnedTokens": 18044
     },
     {
       "step": 204,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 26334,
-      "returnedTokens": 18158
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 27181,
+      "returnedTokens": 18122
     },
     {
       "step": 206,
-      "planPct": 98.5,
-      "solvedPct": 98.5,
-      "rawTokens": 26459,
-      "returnedTokens": 18299
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 27352,
+      "returnedTokens": 18308
     },
     {
       "step": 208,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 26677,
-      "returnedTokens": 18530
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 27659,
+      "returnedTokens": 18630
     },
     {
       "step": 210,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 26999,
-      "returnedTokens": 18642
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 27965,
+      "returnedTokens": 18725
     },
     {
       "step": 212,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27066,
-      "returnedTokens": 18727
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28048,
+      "returnedTokens": 18827
     },
     {
       "step": 214,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27139,
-      "returnedTokens": 18818
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28176,
+      "returnedTokens": 18971
     },
     {
       "step": 216,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27344,
-      "returnedTokens": 19038
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28326,
+      "returnedTokens": 19138
     },
     {
       "step": 218,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27466,
-      "returnedTokens": 19169
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28448,
+      "returnedTokens": 19269
     },
     {
       "step": 220,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27511,
-      "returnedTokens": 19225
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28683,
+      "returnedTokens": 19321
     },
     {
       "step": 222,
-      "planPct": 98.6,
-      "solvedPct": 98.6,
-      "rawTokens": 27785,
-      "returnedTokens": 19323
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28767,
+      "returnedTokens": 19423
     },
     {
       "step": 224,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 27882,
-      "returnedTokens": 19431
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28864,
+      "returnedTokens": 19531
     },
     {
       "step": 226,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 27960,
-      "returnedTokens": 19521
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 28942,
+      "returnedTokens": 19618
     },
     {
       "step": 228,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 28108,
-      "returnedTokens": 19676
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 29090,
+      "returnedTokens": 19773
     },
     {
       "step": 230,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 28625,
-      "returnedTokens": 19790
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 29632,
+      "returnedTokens": 19911
     },
     {
       "step": 232,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 28773,
-      "returnedTokens": 19950
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 29755,
+      "returnedTokens": 20047
     },
     {
       "step": 234,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 28834,
-      "returnedTokens": 20037
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 29816,
+      "returnedTokens": 20134
     },
     {
       "step": 236,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 28941,
-      "returnedTokens": 20159
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30054,
+      "returnedTokens": 20390
     },
     {
       "step": 238,
-      "planPct": 98.7,
-      "solvedPct": 98.7,
-      "rawTokens": 29157,
-      "returnedTokens": 20387
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30139,
+      "returnedTokens": 20484
     },
     {
       "step": 240,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 29202,
-      "returnedTokens": 20444
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30184,
+      "returnedTokens": 20541
     },
     {
       "step": 242,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 29535,
-      "returnedTokens": 20500
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30517,
+      "returnedTokens": 20597
     },
     {
       "step": 244,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 29654,
-      "returnedTokens": 20630
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30636,
+      "returnedTokens": 20727
     },
     {
       "step": 246,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 29796,
-      "returnedTokens": 20781
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30778,
+      "returnedTokens": 20878
     },
     {
       "step": 248,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 30013,
-      "returnedTokens": 21011
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 30995,
+      "returnedTokens": 21108
     },
     {
       "step": 250,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 31131,
-      "returnedTokens": 21372
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 32113,
+      "returnedTokens": 21469
     },
     {
       "step": 252,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 31463,
-      "returnedTokens": 21716
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 32445,
+      "returnedTokens": 21813
     },
     {
       "step": 254,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 31552,
-      "returnedTokens": 21830
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 32534,
+      "returnedTokens": 21927
     },
     {
       "step": 256,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 32022,
-      "returnedTokens": 22318
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 32661,
+      "returnedTokens": 22069
     },
     {
       "step": 258,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 32163,
-      "returnedTokens": 22467
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 33145,
+      "returnedTokens": 22564
     },
     {
       "step": 260,
-      "planPct": 98.8,
-      "solvedPct": 98.8,
-      "rawTokens": 32243,
-      "returnedTokens": 22559
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 33225,
+      "returnedTokens": 22656
     },
     {
       "step": 262,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 32317,
-      "returnedTokens": 22647
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 33299,
+      "returnedTokens": 22744
     },
     {
       "step": 264,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 32873,
-      "returnedTokens": 22716
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 33855,
+      "returnedTokens": 22813
     },
     {
       "step": 266,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 33030,
-      "returnedTokens": 22885
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 34016,
+      "returnedTokens": 22982
     },
     {
       "step": 268,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 33235,
-      "returnedTokens": 23097
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 34217,
+      "returnedTokens": 23194
     },
     {
       "step": 270,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 33781,
-      "returnedTokens": 23240
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 34767,
+      "returnedTokens": 23341
     },
     {
       "step": 272,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 33918,
-      "returnedTokens": 23397
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 34900,
+      "returnedTokens": 23494
     },
     {
       "step": 274,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 34091,
-      "returnedTokens": 23589
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 35004,
+      "returnedTokens": 23614
     },
     {
       "step": 276,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 34280,
-      "returnedTokens": 23793
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 35262,
+      "returnedTokens": 23890
     },
     {
       "step": 278,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 34431,
-      "returnedTokens": 23953
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 35413,
+      "returnedTokens": 24050
     },
     {
       "step": 280,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 34497,
-      "returnedTokens": 24030
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 35479,
+      "returnedTokens": 24127
     },
     {
       "step": 282,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 34748,
-      "returnedTokens": 24085
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 35730,
+      "returnedTokens": 24182
     },
     {
       "step": 284,
-      "planPct": 98.9,
-      "solvedPct": 98.9,
-      "rawTokens": 35134,
-      "returnedTokens": 24494
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36116,
+      "returnedTokens": 24591
     },
     {
       "step": 286,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 35284,
-      "returnedTokens": 24654
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36266,
+      "returnedTokens": 24751
     },
     {
       "step": 288,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 35444,
-      "returnedTokens": 24821
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36426,
+      "returnedTokens": 24918
     },
     {
       "step": 290,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 35824,
-      "returnedTokens": 24945
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36766,
+      "returnedTokens": 25002
     },
     {
       "step": 292,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 35950,
-      "returnedTokens": 25088
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36892,
+      "returnedTokens": 25145
     },
     {
       "step": 294,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36000,
-      "returnedTokens": 25160
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 36982,
+      "returnedTokens": 25257
     },
     {
       "step": 296,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36124,
-      "returnedTokens": 25299
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37176,
+      "returnedTokens": 25467
     },
     {
       "step": 298,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36321,
-      "returnedTokens": 25508
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37313,
+      "returnedTokens": 25618
     },
     {
       "step": 300,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36399,
-      "returnedTokens": 25598
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37381,
+      "returnedTokens": 25695
     },
     {
       "step": 302,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36609,
-      "returnedTokens": 25666
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37591,
+      "returnedTokens": 25763
     },
     {
       "step": 304,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 36812,
-      "returnedTokens": 25879
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37794,
+      "returnedTokens": 25976
     },
     {
       "step": 306,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 37061,
-      "returnedTokens": 26136
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 37969,
+      "returnedTokens": 26165
     },
     {
       "step": 308,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 37163,
-      "returnedTokens": 26245
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 38148,
+      "returnedTokens": 26350
     },
     {
       "step": 310,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 37906,
-      "returnedTokens": 26413
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 38891,
+      "returnedTokens": 26518
     },
     {
       "step": 312,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 38073,
-      "returnedTokens": 26601
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39058,
+      "returnedTokens": 26706
     },
     {
       "step": 314,
-      "planPct": 99,
-      "solvedPct": 99,
-      "rawTokens": 38417,
-      "returnedTokens": 26964
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39203,
+      "returnedTokens": 26867
     },
     {
       "step": 316,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 38615,
-      "returnedTokens": 27176
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39600,
+      "returnedTokens": 27281
     },
     {
       "step": 318,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 38764,
-      "returnedTokens": 27333
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39649,
+      "returnedTokens": 27339
     },
     {
       "step": 320,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 38813,
-      "returnedTokens": 27395
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39798,
+      "returnedTokens": 27500
     },
     {
       "step": 322,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 38867,
-      "returnedTokens": 27465
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 39852,
+      "returnedTokens": 27570
     },
     {
       "step": 324,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 39265,
-      "returnedTokens": 27526
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 40250,
+      "returnedTokens": 27631
     },
     {
       "step": 326,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 39314,
-      "returnedTokens": 27591
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 40339,
+      "returnedTokens": 27733
     },
     {
       "step": 328,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 39543,
-      "returnedTokens": 27832
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 41233,
+      "returnedTokens": 27948
     },
     {
       "step": 330,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 40421,
-      "returnedTokens": 28035
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 41637,
+      "returnedTokens": 28372
     },
     {
       "step": 332,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 40683,
-      "returnedTokens": 28319
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 41899,
+      "returnedTokens": 28656
     },
     {
       "step": 334,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 40882,
-      "returnedTokens": 28534
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 42098,
+      "returnedTokens": 28871
     },
     {
       "step": 336,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 41368,
-      "returnedTokens": 29038
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 42584,
+      "returnedTokens": 29375
     },
     {
       "step": 338,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 41501,
-      "returnedTokens": 29180
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 42717,
+      "returnedTokens": 29517
     },
     {
       "step": 340,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 41580,
-      "returnedTokens": 29272
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 42796,
+      "returnedTokens": 29609
     },
     {
       "step": 342,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 42567,
-      "returnedTokens": 29387
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 43783,
+      "returnedTokens": 29724
     },
     {
       "step": 344,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 42758,
-      "returnedTokens": 29590
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 43974,
+      "returnedTokens": 29927
     },
     {
       "step": 346,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 42903,
-      "returnedTokens": 29743
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 44137,
+      "returnedTokens": 30104
     },
     {
       "step": 348,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 43130,
-      "returnedTokens": 29983
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 44346,
+      "returnedTokens": 30320
     },
     {
       "step": 350,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 44248,
-      "returnedTokens": 30238
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 45464,
+      "returnedTokens": 30575
     },
     {
       "step": 352,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 44486,
-      "returnedTokens": 30488
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 45702,
+      "returnedTokens": 30825
     },
     {
       "step": 354,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 44545,
-      "returnedTokens": 30572
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 45761,
+      "returnedTokens": 30909
     },
     {
       "step": 356,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 45057,
-      "returnedTokens": 31102
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 46273,
+      "returnedTokens": 31439
     },
     {
       "step": 358,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 45209,
-      "returnedTokens": 31262
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 46425,
+      "returnedTokens": 31599
     },
     {
       "step": 360,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 45252,
-      "returnedTokens": 31317
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 46468,
+      "returnedTokens": 31654
     },
     {
       "step": 362,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 45715,
-      "returnedTokens": 31374
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 46931,
+      "returnedTokens": 31711
     },
     {
       "step": 364,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 45897,
-      "returnedTokens": 31567
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 47113,
+      "returnedTokens": 31904
     },
     {
       "step": 366,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 46107,
-      "returnedTokens": 31784
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 47323,
+      "returnedTokens": 32121
     },
     {
       "step": 368,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 46304,
-      "returnedTokens": 31991
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 47520,
+      "returnedTokens": 32328
     },
     {
       "step": 370,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 47284,
-      "returnedTokens": 32110
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 48724,
+      "returnedTokens": 32668
     },
     {
       "step": 372,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 47642,
-      "returnedTokens": 32486
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 48852,
+      "returnedTokens": 32811
     },
     {
       "step": 374,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 47821,
-      "returnedTokens": 32679
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 48989,
+      "returnedTokens": 32969
     },
     {
       "step": 376,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 48333,
-      "returnedTokens": 33209
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 49204,
+      "returnedTokens": 33200
     },
     {
       "step": 378,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 48488,
-      "returnedTokens": 33373
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 49704,
+      "returnedTokens": 33710
     },
     {
       "step": 380,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 48562,
-      "returnedTokens": 33458
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 49778,
+      "returnedTokens": 33795
     },
     {
       "step": 382,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 48618,
-      "returnedTokens": 33528
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 49834,
+      "returnedTokens": 33865
     },
     {
       "step": 384,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 49165,
-      "returnedTokens": 33587
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 50381,
+      "returnedTokens": 33924
     },
     {
       "step": 386,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 49319,
-      "returnedTokens": 33754
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 50539,
+      "returnedTokens": 34091
     },
     {
       "step": 388,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 49465,
-      "returnedTokens": 33907
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 50681,
+      "returnedTokens": 34244
     },
     {
       "step": 390,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 50683,
-      "returnedTokens": 34249
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 51899,
+      "returnedTokens": 34586
     },
     {
       "step": 392,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 50974,
-      "returnedTokens": 34561
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 52186,
+      "returnedTokens": 34896
     },
     {
       "step": 394,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 51094,
-      "returnedTokens": 34699
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 52310,
+      "returnedTokens": 35036
     },
     {
       "step": 396,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 51695,
-      "returnedTokens": 35317
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 52911,
+      "returnedTokens": 35654
     },
     {
       "step": 398,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 51806,
-      "returnedTokens": 35436
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 53022,
+      "returnedTokens": 35773
     },
     {
       "step": 400,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 52417,
-      "returnedTokens": 35509
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 53102,
+      "returnedTokens": 35864
     },
     {
       "step": 402,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 52489,
-      "returnedTokens": 35595
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 53705,
+      "returnedTokens": 35932
     },
     {
       "step": 404,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 52872,
-      "returnedTokens": 35994
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 54088,
+      "returnedTokens": 36331
     },
     {
       "step": 406,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 53218,
-      "returnedTokens": 36213
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 54456,
+      "returnedTokens": 36563
     },
     {
       "step": 408,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 53480,
-      "returnedTokens": 36482
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 54696,
+      "returnedTokens": 36819
     },
     {
       "step": 410,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 54693,
-      "returnedTokens": 36818
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 55953,
+      "returnedTokens": 37203
     },
     {
       "step": 412,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 55094,
-      "returnedTokens": 37236
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 56310,
+      "returnedTokens": 37573
     },
     {
       "step": 414,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 55184,
-      "returnedTokens": 37350
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 56400,
+      "returnedTokens": 37687
     },
     {
       "step": 416,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 55312,
-      "returnedTokens": 37493
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57002,
+      "returnedTokens": 38307
     },
     {
       "step": 418,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 55892,
-      "returnedTokens": 38085
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57108,
+      "returnedTokens": 38422
     },
     {
       "step": 420,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 55953,
-      "returnedTokens": 38157
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57169,
+      "returnedTokens": 38494
     },
     {
       "step": 422,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 56185,
-      "returnedTokens": 38400
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57444,
+      "returnedTokens": 38566
     },
     {
       "step": 424,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 56460,
-      "returnedTokens": 38472
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57676,
+      "returnedTokens": 38809
     },
     {
       "step": 426,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 56662,
-      "returnedTokens": 38690
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 57854,
+      "returnedTokens": 38996
     },
     {
       "step": 428,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 56806,
-      "returnedTokens": 38841
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 58090,
+      "returnedTokens": 39246
     },
     {
       "step": 430,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 57931,
-      "returnedTokens": 39117
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 59215,
+      "returnedTokens": 39522
     },
     {
       "step": 432,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 58083,
-      "returnedTokens": 39292
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 59367,
+      "returnedTokens": 39697
     },
     {
       "step": 434,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 58197,
-      "returnedTokens": 39422
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 59481,
+      "returnedTokens": 39827
     },
     {
       "step": 436,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 58793,
-      "returnedTokens": 40035
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 60077,
+      "returnedTokens": 40440
     },
     {
       "step": 438,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 58925,
-      "returnedTokens": 40176
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 60209,
+      "returnedTokens": 40581
     },
     {
       "step": 440,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 58974,
-      "returnedTokens": 40237
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 60258,
+      "returnedTokens": 40642
     },
     {
       "step": 442,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 59623,
-      "returnedTokens": 40337
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 60907,
+      "returnedTokens": 40742
     },
     {
       "step": 444,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 59677,
-      "returnedTokens": 40405
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 60961,
+      "returnedTokens": 40810
     },
     {
       "step": 446,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 59707,
-      "returnedTokens": 40447
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 61047,
+      "returnedTokens": 40908
     },
     {
       "step": 448,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 59859,
-      "returnedTokens": 40613
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 61430,
+      "returnedTokens": 41305
     },
     {
       "step": 450,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 59992,
-      "returnedTokens": 40763
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62042,
+      "returnedTokens": 41434
     },
     {
       "step": 452,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 60061,
-      "returnedTokens": 40855
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62111,
+      "returnedTokens": 41526
     },
     {
       "step": 454,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 60177,
-      "returnedTokens": 40987
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62227,
+      "returnedTokens": 41658
     },
     {
       "step": 456,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 60475,
-      "returnedTokens": 41302
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62525,
+      "returnedTokens": 41973
     },
     {
       "step": 458,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 60619,
-      "returnedTokens": 41455
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62669,
+      "returnedTokens": 42126
     },
     {
       "step": 460,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 60703,
-      "returnedTokens": 41551
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 62753,
+      "returnedTokens": 42222
     },
     {
       "step": 462,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 61066,
-      "returnedTokens": 41687
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 63116,
+      "returnedTokens": 42358
     },
     {
       "step": 464,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 61291,
-      "returnedTokens": 41923
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 63341,
+      "returnedTokens": 42594
     },
     {
       "step": 466,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 61499,
-      "returnedTokens": 42140
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 63531,
+      "returnedTokens": 42800
     },
     {
       "step": 468,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 61733,
-      "returnedTokens": 42389
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 63783,
+      "returnedTokens": 43060
     },
     {
       "step": 470,
-      "planPct": 99.1,
-      "solvedPct": 99.1,
-      "rawTokens": 62272,
-      "returnedTokens": 42519
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64322,
+      "returnedTokens": 43190
     },
     {
       "step": 472,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 62447,
-      "returnedTokens": 42709
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64479,
+      "returnedTokens": 43365
     },
     {
       "step": 474,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 62499,
-      "returnedTokens": 42787
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64549,
+      "returnedTokens": 43458
     },
     {
       "step": 476,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 62757,
-      "returnedTokens": 43063
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64658,
+      "returnedTokens": 43582
     },
     {
       "step": 478,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 62881,
-      "returnedTokens": 43195
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64931,
+      "returnedTokens": 43866
     },
     {
       "step": 480,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 62930,
-      "returnedTokens": 43257
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 64980,
+      "returnedTokens": 43928
     },
     {
       "step": 482,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 63080,
-      "returnedTokens": 43317
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 65130,
+      "returnedTokens": 43988
     },
     {
       "step": 484,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 63260,
-      "returnedTokens": 43508
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 65310,
+      "returnedTokens": 44179
     },
     {
       "step": 486,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 63460,
-      "returnedTokens": 43717
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 65510,
+      "returnedTokens": 44388
     },
     {
       "step": 488,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 63633,
-      "returnedTokens": 43900
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 65683,
+      "returnedTokens": 44571
     },
     {
       "step": 490,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 64448,
-      "returnedTokens": 44149
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 66498,
+      "returnedTokens": 44820
     },
     {
       "step": 492,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 64738,
-      "returnedTokens": 44449
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 66788,
+      "returnedTokens": 45120
     },
     {
       "step": 494,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 64862,
-      "returnedTokens": 44599
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 66912,
+      "returnedTokens": 45270
     },
     {
       "step": 496,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65203,
-      "returnedTokens": 44958
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67005,
+      "returnedTokens": 45378
     },
     {
       "step": 498,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65309,
-      "returnedTokens": 45072
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67359,
+      "returnedTokens": 45743
     },
     {
       "step": 500,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65374,
-      "returnedTokens": 45149
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67424,
+      "returnedTokens": 45820
     },
     {
       "step": 502,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65709,
-      "returnedTokens": 45204
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67468,
+      "returnedTokens": 45878
     },
     {
       "step": 504,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65753,
-      "returnedTokens": 45262
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67803,
+      "returnedTokens": 45933
     },
     {
       "step": 506,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 65863,
-      "returnedTokens": 45381
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 67913,
+      "returnedTokens": 46052
     },
     {
       "step": 508,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 66064,
-      "returnedTokens": 45593
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 68114,
+      "returnedTokens": 46264
     },
     {
       "step": 510,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 66541,
-      "returnedTokens": 45711
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 68591,
+      "returnedTokens": 46382
     },
     {
       "step": 512,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 66596,
-      "returnedTokens": 45785
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 68648,
+      "returnedTokens": 46459
     },
     {
       "step": 514,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 66742,
-      "returnedTokens": 45950
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 68768,
+      "returnedTokens": 46595
     },
     {
       "step": 516,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 66965,
-      "returnedTokens": 46188
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 68902,
+      "returnedTokens": 46739
     },
     {
       "step": 518,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 67095,
-      "returnedTokens": 46326
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 69145,
+      "returnedTokens": 46997
     },
     {
       "step": 520,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 67388,
-      "returnedTokens": 46380
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 69187,
+      "returnedTokens": 47051
     },
     {
       "step": 522,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 67428,
-      "returnedTokens": 46434
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 69745,
+      "returnedTokens": 47376
     },
     {
       "step": 524,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 67837,
-      "returnedTokens": 46866
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 69887,
+      "returnedTokens": 47537
     },
     {
       "step": 526,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 67943,
-      "returnedTokens": 46987
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 70018,
+      "returnedTokens": 47677
     },
     {
       "step": 528,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 68123,
-      "returnedTokens": 47174
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 70173,
+      "returnedTokens": 47845
     },
     {
       "step": 530,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 69222,
-      "returnedTokens": 47425
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 71272,
+      "returnedTokens": 48087
     },
     {
       "step": 532,
-      "planPct": 99.2,
-      "solvedPct": 99.2,
-      "rawTokens": 69408,
-      "returnedTokens": 47627
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 71511,
+      "returnedTokens": 48340
     },
     {
       "step": 534,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 69545,
-      "returnedTokens": 47785
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 71595,
+      "returnedTokens": 48447
     },
     {
       "step": 536,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 70081,
-      "returnedTokens": 48338
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 72131,
+      "returnedTokens": 49000
     },
     {
       "step": 538,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 70199,
-      "returnedTokens": 48465
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 72249,
+      "returnedTokens": 49127
     },
     {
       "step": 540,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 70283,
-      "returnedTokens": 48561
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 72333,
+      "returnedTokens": 49223
     },
     {
       "step": 542,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 70612,
-      "returnedTokens": 48636
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 72662,
+      "returnedTokens": 49298
     },
     {
       "step": 544,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 70823,
-      "returnedTokens": 48857
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 72873,
+      "returnedTokens": 49519
     },
     {
       "step": 546,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 71001,
-      "returnedTokens": 49047
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 73051,
+      "returnedTokens": 49709
     },
     {
       "step": 548,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 71153,
-      "returnedTokens": 49205
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 73325,
+      "returnedTokens": 49990
     },
     {
       "step": 550,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 72399,
-      "returnedTokens": 49524
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 74571,
+      "returnedTokens": 50309
     },
     {
       "step": 552,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 72632,
-      "returnedTokens": 49776
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 74804,
+      "returnedTokens": 50561
     },
     {
       "step": 554,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 72823,
-      "returnedTokens": 49982
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 74995,
+      "returnedTokens": 50767
     },
     {
       "step": 556,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 73467,
-      "returnedTokens": 50643
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 75639,
+      "returnedTokens": 51428
     },
     {
       "step": 558,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 73507,
-      "returnedTokens": 50692
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 75679,
+      "returnedTokens": 51477
     },
     {
       "step": 560,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 73650,
-      "returnedTokens": 50846
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 75822,
+      "returnedTokens": 51631
     },
     {
       "step": 562,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 73702,
-      "returnedTokens": 50912
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 76418,
+      "returnedTokens": 51726
     },
     {
       "step": 564,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 74298,
-      "returnedTokens": 51007
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 76470,
+      "returnedTokens": 51792
     },
     {
       "step": 566,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 74417,
-      "returnedTokens": 51142
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 76625,
+      "returnedTokens": 51960
     },
     {
       "step": 568,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 74599,
-      "returnedTokens": 51336
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 76950,
+      "returnedTokens": 52300
     },
     {
       "step": 570,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 74945,
-      "returnedTokens": 51481
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 77296,
+      "returnedTokens": 52445
     },
     {
       "step": 572,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 75015,
-      "returnedTokens": 51572
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 77336,
+      "returnedTokens": 52510
     },
     {
       "step": 574,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 75116,
-      "returnedTokens": 51691
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 77467,
+      "returnedTokens": 52655
     },
     {
       "step": 576,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 75321,
-      "returnedTokens": 51913
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 77672,
+      "returnedTokens": 52877
     },
     {
       "step": 578,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 75358,
-      "returnedTokens": 51959
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 77709,
+      "returnedTokens": 52923
     },
     {
       "step": 580,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 75664,
-      "returnedTokens": 52019
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 78015,
+      "returnedTokens": 52983
     },
     {
       "step": 582,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 76153,
-      "returnedTokens": 52178
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 78504,
+      "returnedTokens": 53142
     },
     {
       "step": 584,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 76185,
-      "returnedTokens": 52222
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 78604,
+      "returnedTokens": 53253
     },
     {
       "step": 586,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 76341,
-      "returnedTokens": 52386
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 78692,
+      "returnedTokens": 53350
     },
     {
       "step": 588,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 76470,
-      "returnedTokens": 52525
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 78821,
+      "returnedTokens": 53489
     },
     {
       "step": 590,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 76896,
-      "returnedTokens": 52613
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79247,
+      "returnedTokens": 53577
     },
     {
       "step": 592,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77030,
-      "returnedTokens": 52758
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79315,
+      "returnedTokens": 53666
     },
     {
       "step": 594,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77067,
-      "returnedTokens": 52820
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79418,
+      "returnedTokens": 53784
     },
     {
       "step": 596,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77184,
-      "returnedTokens": 52952
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79668,
+      "returnedTokens": 54051
     },
     {
       "step": 598,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77441,
-      "returnedTokens": 53219
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79792,
+      "returnedTokens": 54183
     },
     {
       "step": 600,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77495,
-      "returnedTokens": 53286
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 79999,
+      "returnedTokens": 54236
     },
     {
       "step": 602,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77712,
-      "returnedTokens": 53352
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 80063,
+      "returnedTokens": 54316
     },
     {
       "step": 604,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 77906,
-      "returnedTokens": 53558
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 80257,
+      "returnedTokens": 54522
     },
     {
       "step": 606,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 78069,
-      "returnedTokens": 53729
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 80420,
+      "returnedTokens": 54693
     },
     {
       "step": 608,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 78207,
-      "returnedTokens": 53880
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 80558,
+      "returnedTokens": 54844
     },
     {
       "step": 610,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 78283,
-      "returnedTokens": 53978
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 80634,
+      "returnedTokens": 54942
     },
     {
       "step": 612,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 78927,
-      "returnedTokens": 54142
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81278,
+      "returnedTokens": 55106
     },
     {
       "step": 614,
-      "planPct": 99.3,
-      "solvedPct": 99.3,
-      "rawTokens": 78997,
-      "returnedTokens": 54231
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81348,
+      "returnedTokens": 55195
     },
     {
       "step": 616,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79177,
-      "returnedTokens": 54427
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81623,
+      "returnedTokens": 55488
     },
     {
       "step": 618,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79381,
-      "returnedTokens": 54642
-    },
-    {
-      "step": 620,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79435,
-      "returnedTokens": 54708
-    },
-    {
-      "step": 622,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79643,
-      "returnedTokens": 54773
-    },
-    {
-      "step": 624,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79707,
-      "returnedTokens": 54851
-    },
-    {
-      "step": 626,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 79887,
-      "returnedTokens": 55039
-    },
-    {
-      "step": 628,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 80097,
-      "returnedTokens": 55258
-    },
-    {
-      "step": 630,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 80834,
-      "returnedTokens": 55496
-    },
-    {
-      "step": 632,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 80920,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81732,
       "returnedTokens": 55606
     },
     {
+      "step": 620,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81786,
+      "returnedTokens": 55672
+    },
+    {
+      "step": 622,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 81994,
+      "returnedTokens": 55737
+    },
+    {
+      "step": 624,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 82058,
+      "returnedTokens": 55815
+    },
+    {
+      "step": 626,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 82238,
+      "returnedTokens": 56003
+    },
+    {
+      "step": 628,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 82448,
+      "returnedTokens": 56222
+    },
+    {
+      "step": 630,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83185,
+      "returnedTokens": 56460
+    },
+    {
+      "step": 632,
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83274,
+      "returnedTokens": 56571
+    },
+    {
       "step": 634,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 81022,
-      "returnedTokens": 55724
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83373,
+      "returnedTokens": 56688
     },
     {
       "step": 636,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 81307,
-      "returnedTokens": 56027
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83479,
+      "returnedTokens": 56809
     },
     {
       "step": 638,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 81440,
-      "returnedTokens": 56169
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83791,
+      "returnedTokens": 57133
     },
     {
       "step": 640,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 81486,
-      "returnedTokens": 56226
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 83837,
+      "returnedTokens": 57190
     },
     {
       "step": 642,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 81683,
-      "returnedTokens": 56286
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 84304,
+      "returnedTokens": 57525
     },
     {
       "step": 644,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 82155,
-      "returnedTokens": 56781
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 84506,
+      "returnedTokens": 57745
     },
     {
       "step": 646,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 82337,
-      "returnedTokens": 56971
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 84688,
+      "returnedTokens": 57935
     },
     {
       "step": 648,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 82532,
-      "returnedTokens": 57178
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 84883,
+      "returnedTokens": 58142
     },
     {
       "step": 650,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 83302,
-      "returnedTokens": 57391
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 85595,
+      "returnedTokens": 58297
     },
     {
       "step": 652,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 83448,
-      "returnedTokens": 57552
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 85846,
+      "returnedTokens": 58559
     },
     {
       "step": 654,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 83553,
-      "returnedTokens": 57677
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 85904,
+      "returnedTokens": 58641
     },
     {
       "step": 656,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 83657,
-      "returnedTokens": 57796
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 86257,
+      "returnedTokens": 59012
     },
     {
       "step": 658,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84026,
-      "returnedTokens": 58176
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 86377,
+      "returnedTokens": 59140
     },
     {
       "step": 660,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84503,
-      "returnedTokens": 58248
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 86854,
+      "returnedTokens": 59212
     },
     {
       "step": 662,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84551,
-      "returnedTokens": 58310
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 86902,
+      "returnedTokens": 59274
     },
     {
       "step": 664,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84667,
-      "returnedTokens": 58437
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 87018,
+      "returnedTokens": 59401
     },
     {
       "step": 666,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84762,
-      "returnedTokens": 58546
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 87113,
+      "returnedTokens": 59510
     },
     {
       "step": 668,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 84856,
-      "returnedTokens": 58647
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 87276,
+      "returnedTokens": 59680
     },
     {
       "step": 670,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 85469,
-      "returnedTokens": 58837
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 87889,
+      "returnedTokens": 59870
     },
     {
       "step": 672,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 85683,
-      "returnedTokens": 59071
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88024,
+      "returnedTokens": 60031
     },
     {
       "step": 674,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 85738,
-      "returnedTokens": 59151
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88123,
+      "returnedTokens": 60147
     },
     {
       "step": 676,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 85904,
-      "returnedTokens": 59332
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88324,
+      "returnedTokens": 60365
     },
     {
       "step": 678,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 86064,
-      "returnedTokens": 59500
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88484,
+      "returnedTokens": 60533
     },
     {
       "step": 680,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 86098,
-      "returnedTokens": 59545
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88518,
+      "returnedTokens": 60578
     },
     {
       "step": 682,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 86239,
-      "returnedTokens": 59590
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88659,
+      "returnedTokens": 60623
     },
     {
       "step": 684,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 86261,
-      "returnedTokens": 59626
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88681,
+      "returnedTokens": 60659
     },
     {
       "step": 686,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 86345,
-      "returnedTokens": 59718
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 88765,
+      "returnedTokens": 60751
     },
     {
       "step": 688,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 87075,
-      "returnedTokens": 59844
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 89099,
+      "returnedTokens": 61099
     },
     {
       "step": 690,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 87314,
-      "returnedTokens": 60093
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 89977,
+      "returnedTokens": 61376
     },
     {
       "step": 692,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 87530,
-      "returnedTokens": 60334
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 90277,
+      "returnedTokens": 61687
     },
     {
       "step": 694,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 87914,
-      "returnedTokens": 60728
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 90395,
+      "returnedTokens": 61830
     },
     {
       "step": 696,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 88057,
-      "returnedTokens": 60896
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 90715,
+      "returnedTokens": 62167
     },
     {
       "step": 698,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 88115,
-      "returnedTokens": 60962
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 90856,
+      "returnedTokens": 62317
     },
     {
       "step": 700,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 88277,
-      "returnedTokens": 61136
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 90935,
+      "returnedTokens": 62407
     },
     {
       "step": 702,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 88531,
-      "returnedTokens": 61406
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 91247,
+      "returnedTokens": 62475
     },
     {
       "step": 704,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 88843,
-      "returnedTokens": 61474
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 91501,
+      "returnedTokens": 62745
     },
     {
       "step": 706,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 89050,
-      "returnedTokens": 61689
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 91708,
+      "returnedTokens": 62960
     },
     {
       "step": 708,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 89280,
-      "returnedTokens": 61935
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 91938,
+      "returnedTokens": 63206
     },
     {
       "step": 710,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 89913,
-      "returnedTokens": 62052
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 92600,
+      "returnedTokens": 63347
     },
     {
       "step": 712,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 89982,
-      "returnedTokens": 62141
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 92746,
+      "returnedTokens": 63511
     },
     {
       "step": 714,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 90155,
-      "returnedTokens": 62329
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 92813,
+      "returnedTokens": 63600
     },
     {
       "step": 716,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 90293,
-      "returnedTokens": 62482
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 92951,
+      "returnedTokens": 63753
     },
     {
       "step": 718,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 90585,
-      "returnedTokens": 62784
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 93243,
+      "returnedTokens": 64055
     },
     {
       "step": 720,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 90633,
-      "returnedTokens": 62844
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 93291,
+      "returnedTokens": 64115
     },
     {
       "step": 722,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 90942,
-      "returnedTokens": 62908
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 93600,
+      "returnedTokens": 64179
     },
     {
       "step": 724,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 91115,
-      "returnedTokens": 63092
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 93773,
+      "returnedTokens": 64363
     },
     {
       "step": 726,
-      "planPct": 99.4,
-      "solvedPct": 99.4,
-      "rawTokens": 91286,
-      "returnedTokens": 63270
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 93944,
+      "returnedTokens": 64541
     },
     {
       "step": 728,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 91521,
-      "returnedTokens": 63518
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 94179,
+      "returnedTokens": 64789
     },
     {
       "step": 730,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92005,
-      "returnedTokens": 63659
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 94663,
+      "returnedTokens": 64930
     },
     {
       "step": 732,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92160,
-      "returnedTokens": 63826
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 94818,
+      "returnedTokens": 65097
     },
     {
       "step": 734,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92198,
-      "returnedTokens": 63890
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 94856,
+      "returnedTokens": 65161
     },
     {
       "step": 736,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92355,
-      "returnedTokens": 64064
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95013,
+      "returnedTokens": 65335
     },
     {
       "step": 738,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92506,
-      "returnedTokens": 64223
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95164,
+      "returnedTokens": 65494
     },
     {
       "step": 740,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92554,
-      "returnedTokens": 64282
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95212,
+      "returnedTokens": 65553
     },
     {
       "step": 742,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92705,
-      "returnedTokens": 64341
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95363,
+      "returnedTokens": 65612
     },
     {
       "step": 744,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92755,
-      "returnedTokens": 64405
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95413,
+      "returnedTokens": 65676
     },
     {
       "step": 746,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 92872,
-      "returnedTokens": 64530
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95530,
+      "returnedTokens": 65801
     },
     {
       "step": 748,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 93112,
-      "returnedTokens": 64782
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 95770,
+      "returnedTokens": 66053
     },
     {
       "step": 750,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 93827,
-      "returnedTokens": 64985
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 96485,
+      "returnedTokens": 66256
     },
     {
       "step": 752,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 93963,
-      "returnedTokens": 65139
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 96715,
+      "returnedTokens": 66496
     },
     {
       "step": 754,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 94131,
-      "returnedTokens": 65324
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 96789,
+      "returnedTokens": 66595
     },
     {
       "step": 756,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 94474,
-      "returnedTokens": 65684
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 96996,
+      "returnedTokens": 66812
     },
     {
       "step": 758,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 94574,
-      "returnedTokens": 65793
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 97157,
+      "returnedTokens": 66989
     },
     {
       "step": 760,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 94617,
-      "returnedTokens": 65849
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 97275,
+      "returnedTokens": 67120
     },
     {
       "step": 762,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 95246,
-      "returnedTokens": 66172
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 97639,
+      "returnedTokens": 67175
     },
     {
       "step": 764,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 95383,
-      "returnedTokens": 66329
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 98041,
+      "returnedTokens": 67600
     },
     {
       "step": 766,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 95481,
-      "returnedTokens": 66440
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 98156,
+      "returnedTokens": 67723
     },
     {
       "step": 768,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 95649,
-      "returnedTokens": 66615
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 98307,
+      "returnedTokens": 67886
     },
     {
       "step": 770,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 96723,
-      "returnedTokens": 66932
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 99348,
+      "returnedTokens": 68163
     },
     {
       "step": 772,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 97029,
-      "returnedTokens": 67250
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 99687,
+      "returnedTokens": 68512
     },
     {
       "step": 774,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 97125,
-      "returnedTokens": 67373
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 99783,
+      "returnedTokens": 68635
     },
     {
       "step": 776,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 97572,
-      "returnedTokens": 67838
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 99964,
+      "returnedTokens": 68832
     },
     {
       "step": 778,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 97707,
-      "returnedTokens": 67982
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 100365,
+      "returnedTokens": 69244
     },
     {
       "step": 780,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 97775,
-      "returnedTokens": 68062
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 100433,
+      "returnedTokens": 69324
     },
     {
       "step": 782,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 98414,
-      "returnedTokens": 68119
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 101072,
+      "returnedTokens": 69381
     },
     {
       "step": 784,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 98587,
-      "returnedTokens": 68302
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 101245,
+      "returnedTokens": 69564
     },
     {
       "step": 786,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 98741,
-      "returnedTokens": 68469
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 101399,
+      "returnedTokens": 69731
     },
     {
       "step": 788,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 98840,
-      "returnedTokens": 68574
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 101582,
+      "returnedTokens": 69921
     },
     {
       "step": 790,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 99632,
-      "returnedTokens": 68810
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 102374,
+      "returnedTokens": 70157
     },
     {
       "step": 792,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 99928,
-      "returnedTokens": 69126
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 102672,
+      "returnedTokens": 70476
     },
     {
       "step": 794,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 100119,
-      "returnedTokens": 69334
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 102861,
+      "returnedTokens": 70681
     },
     {
       "step": 796,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 100447,
-      "returnedTokens": 69680
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 103189,
+      "returnedTokens": 71027
     },
     {
       "step": 798,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 100568,
-      "returnedTokens": 69809
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 103310,
+      "returnedTokens": 71156
     },
     {
       "step": 800,
-      "planPct": 99.5,
-      "solvedPct": 99.5,
-      "rawTokens": 101141,
-      "returnedTokens": 69861
+      "planPct": 100,
+      "solvedPct": 100,
+      "rawTokens": 103883,
+      "returnedTokens": 71208
     }
   ],
   "recent": [
@@ -2822,7 +2822,7 @@
       "solved": true,
       "raw": 550,
       "returned": 25,
-      "seconds": 0.38,
+      "seconds": 0.25,
       "probes": [
         "git blame -- src/engine.cpp"
       ],
@@ -2836,7 +2836,7 @@
       "solved": true,
       "raw": 23,
       "returned": 27,
-      "seconds": 0.45,
+      "seconds": 0.23,
       "probes": [
         "git worktree list"
       ],
@@ -2850,7 +2850,7 @@
       "solved": true,
       "raw": 14,
       "returned": 18,
-      "seconds": 0.51,
+      "seconds": 0.23,
       "probes": [
         "git stash list"
       ],
@@ -2864,7 +2864,7 @@
       "solved": true,
       "raw": 107,
       "returned": 111,
-      "seconds": 0.65,
+      "seconds": 0.45,
       "probes": [
         "git show 8b39470"
       ],
@@ -2878,7 +2878,7 @@
       "solved": true,
       "raw": 89,
       "returned": 100,
-      "seconds": 0.43,
+      "seconds": 0.22,
       "probes": [
         "git branch --all -vv --sort=-committerdate"
       ],
@@ -2892,23 +2892,9 @@
       "solved": true,
       "raw": 239,
       "returned": 246,
-      "seconds": 0.56,
+      "seconds": 0.51,
       "probes": [
         "git log -n50 main..HEAD"
-      ],
-      "error": null
-    },
-    {
-      "id": "dev-dev_39-author_commits",
-      "intent": "author_commits",
-      "plan": true,
-      "evidence": true,
-      "solved": true,
-      "raw": 93,
-      "returned": 106,
-      "seconds": 0.5,
-      "probes": [
-        "git log -n15 -i --fixed-strings --author=Mateo Rossi"
       ],
       "error": null
     },
@@ -2920,7 +2906,7 @@
       "solved": true,
       "raw": 98,
       "returned": 102,
-      "seconds": 0.22,
+      "seconds": 0.28,
       "probes": [
         "git show HEAD"
       ],
@@ -2934,9 +2920,23 @@
       "solved": true,
       "raw": 91,
       "returned": 103,
-      "seconds": 0.3,
+      "seconds": 0.39,
       "probes": [
         "git log -n15 -i --fixed-strings --grep=parser"
+      ],
+      "error": null
+    },
+    {
+      "id": "dev-dev_39-author_commits",
+      "intent": "author_commits",
+      "plan": true,
+      "evidence": true,
+      "solved": true,
+      "raw": 93,
+      "returned": 106,
+      "seconds": 0.67,
+      "probes": [
+        "git log -n15 -i --fixed-strings --author=Mateo Rossi"
       ],
       "error": null
     },
@@ -2948,23 +2948,9 @@
       "solved": true,
       "raw": 205,
       "returned": 213,
-      "seconds": 0.39,
+      "seconds": 0.72,
       "probes": [
         "git log -n15 -- include/engine.h"
-      ],
-      "error": null
-    },
-    {
-      "id": "dev-dev_39-file_last_change",
-      "intent": "file_last_change",
-      "plan": true,
-      "evidence": true,
-      "solved": true,
-      "raw": 166,
-      "returned": 174,
-      "seconds": 0.63,
-      "probes": [
-        "git log -n15 -- src/core.cpp"
       ],
       "error": null
     },
@@ -2976,29 +2962,43 @@
       "solved": true,
       "raw": 626,
       "returned": 62,
-      "seconds": 0.71,
+      "seconds": 0.83,
       "probes": [
         "git diff main...HEAD"
+      ],
+      "error": null
+    },
+    {
+      "id": "dev-dev_39-file_last_change",
+      "intent": "file_last_change",
+      "plan": true,
+      "evidence": true,
+      "solved": true,
+      "raw": 166,
+      "returned": 174,
+      "seconds": 0.61,
+      "probes": [
+        "git log -n15 -- src/core.cpp"
       ],
       "error": null
     }
   ],
   "summary": {
     "tasks": 800,
-    "modelCalls": 815,
+    "modelCalls": 816,
     "tasksWithModelCalls": 773,
     "modelPlannerTasks": 773,
-    "modelProbeChoiceAccuracy": 0.96248382923674,
+    "modelProbeChoiceAccuracy": 0.9586028460543338,
     "routed": 0.68625,
-    "plan": 0.995,
-    "evidence": 0.995,
-    "solved": 0.995,
-    "recall": 0.9964583333333334,
+    "plan": 1,
+    "evidence": 1,
+    "solved": 1,
+    "recall": 1,
     "readingRight": 0,
     "readingScored": 0,
-    "raw": 101141,
-    "returned": 69861,
+    "raw": 103883,
+    "returned": 71208,
     "errors": 0
   },
-  "finishedAt": 1796660861939
+  "finishedAt": 1796661456118
 }

@@ -89,6 +89,9 @@ class Qwen35FCHandler(QwenFCHandler):
 for registry, display, url in [
     ("qwen3.5-0.8b-FC", "Qwen3.5-0.8B (FC)", "https://huggingface.co/Qwen/Qwen3.5-0.8B"),
     ("hydra-nano-v2-FC", "Hydra Nano v2 (FC)", "https://huggingface.co/rahul05ranjan/hydra-nano-git"),
+    # Hydra Nano v2 with a tool-calling LoRA adapter applied by llama-server (--lora-scaled <adapter>:1).
+    *((f"hydra-nano-v2-{run}-adapter-FC", f"Hydra Nano v2 + {run} adapter (FC)",
+       "https://huggingface.co/rahul05ranjan/hydra-nano-git") for run in ("v5", "v8", "v8s3")),
 ]:
     MODEL_CONFIG_MAPPING[registry] = ModelConfig(
         model_name=registry, display_name=display, url=url, org="Hydra", license="apache-2.0",

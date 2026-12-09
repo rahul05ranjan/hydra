@@ -89,4 +89,6 @@ Do not use failures from the sealed `evals/git1` set to decide changes here; tha
 
 ## By design
 
+- **2026-12-09. Agents often cut Hydra's reply with `| tail`, `| head` or `| grep`; it does not cost reruns.** Claude Code transcripts on this Mac: 64 of 262 `hydra run` calls piped the reply (`| tail -8` to `| tail -40`, or `| grep ... | head`). Rerunning the same command within the next three tool calls with no edit in between: 12 of 64 piped (19%), 46 of 198 not piped (23%). So cutting the reply does not lead to more reruns, and no change is made for it. The one case found where cutting hid the evidence (a Vitest `not.toContain` failure whose digest ended in `+` lines) was the digest's fault and is fixed (`trimLongDiffs`, entry under Fixed). Recheck if a later count shows piped runs rerun more often.
+
 - Hydra does not save tokens on reading source files; Read and Grep stay the default there (forced delegation measured +72% tokens, `TRACKER.md` step 12).

@@ -1,0 +1,67 @@
+{
+ "what": "BFCL v4 accuracy (%) on the categories each model finished before the 2026-12-08 run stopped; multi-turn not generated. llama-server b11563, v2 Q8 6d6542c8..., -fa off, adapters at scale 1.",
+ "adapters": {
+  "v5": "04113812...",
+  "v8": "bf68dcdb...",
+  "v8s3": "4dbfcf38..."
+ },
+ "weighted": {
+  "live_ast": "live simple+multiple+parallel+parallel_multiple weighted by size (1351)",
+  "irrelevance_all": "live_irrelevance+irrelevance weighted by size (1124)"
+ },
+ "models": {
+  "v2": {
+   "live_simple": 64.73,
+   "live_multiple": 66.19,
+   "live_parallel": 68.75,
+   "live_parallel_multiple": 45.83,
+   "live_irrelevance": 27.6,
+   "live_relevance": 93.75,
+   "irrelevance": 42.5,
+   "live_ast": 65.58,
+   "irrelevance_all": 30.78
+  },
+  "v2+v5": {
+   "live_simple": 69.38,
+   "live_multiple": 65.81,
+   "live_parallel": 62.5,
+   "live_parallel_multiple": 45.83,
+   "live_irrelevance": 60.97,
+   "live_relevance": 93.75,
+   "irrelevance": 82.5,
+   "multiple": 88.0,
+   "parallel": 59.5,
+   "parallel_multiple": 71.0,
+   "live_ast": 66.1,
+   "irrelevance_all": 65.57
+  },
+  "v2+v8": {
+   "live_simple": 61.24,
+   "live_multiple": 59.54,
+   "live_parallel": 75.0,
+   "live_parallel_multiple": 50.0,
+   "live_irrelevance": 79.07,
+   "live_relevance": 68.75,
+   "irrelevance": 91.67,
+   "multiple": 84.0,
+   "parallel": 59.0,
+   "live_ast": 59.88,
+   "irrelevance_all": 81.76
+  },
+  "v2+v8s3": {
+   "live_simple": 65.5,
+   "live_multiple": 59.83,
+   "live_parallel": 68.75,
+   "live_parallel_multiple": 66.67,
+   "live_irrelevance": 61.09,
+   "live_relevance": 93.75,
+   "irrelevance": 83.75,
+   "multiple": 84.5,
+   "parallel": 72.5,
+   "parallel_multiple": 67.5,
+   "simple_java": 52.0,
+   "live_ast": 61.14,
+   "irrelevance_all": 65.93
+  }
+ }
+}

@@ -10,6 +10,7 @@ tags:
 - hydra
 - coding-agent
 - tool-use
+- function-calling
 - git
 - read-only
 - local-inference
@@ -220,7 +221,7 @@ model-index:
 
 **A 0.75B-parameter local model that lets a coding agent hand off routine, read-only repository work.**
 
-Hydra Nano is the model behind [Hydra](https://github.com/rahul05ranjan/hydra), a CLI that a frontier coding agent (Claude Code, Codex and others) calls instead of running noisy commands itself. Hydra asks the model to choose from a fixed menu of read-only probes, runs those probes in code, and returns the command's own output lines. The model never writes a shell command.
+Hydra Nano is the model behind [Hydra](https://github.com/rahul05ranjan/hydra), a CLI that a frontier coding agent (Claude Code, Codex and others) calls instead of running noisy commands itself, such as test suites and builds. Hydra asks the model to choose from a fixed menu of read-only probes, runs those probes in code, and returns the command's own output lines. The model never writes a shell command.
 
 One model serves all five Hydra heads:
 
@@ -234,10 +235,10 @@ One model serves all five Hydra heads:
 
 | | |
 |---|---|
-| **Release** | v2, 2026-10-14 |
+| **Release** | v2, 2026-10-14; optional tool-calling adapter v5, 2026-12-09 |
 | **Parameters** | 752,393,024 |
 | **Base model** | [Qwen/Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) |
-| **Files** | `model.safetensors` (FP16, standard Transformers layout) and `hydra-nano-git-Q8_0.gguf` (llama.cpp) |
+| **Files** | `model.safetensors` (FP16, standard Transformers layout) and `hydra-nano-git-Q8_0.gguf` (llama.cpp); optional adapter in `toolcall-adapter-v5/` |
 | **Context used by Hydra** | 8,192 tokens |
 | **Language** | English |
 | **License** | Apache 2.0 |
@@ -274,6 +275,21 @@ These are Hydra 0.3.6 scores. With 0.3.5 code, Git scored 94.2% and OS 98.0% on 
 - **Separation.** Development, held-out and training data come from separate generators, seeds and phrasings. Held-out failures were never inspected.
 - **Receipts.** Every row has a JSON receipt in the [Hydra repository](https://github.com/rahul05ranjan/hydra/tree/main/evals/results/suite).
 
+## In real use
+
+Since 2026-10-17, Hydra has handled 807 calls in 39 coding sessions across 5 projects on the maintainer's machine. Of ~5,133,040 tokens of command output, ~134,914 reached the agent: 97% kept out of context.
+
+| Work | Calls | Output read locally | Reached the agent | Kept out |
+|---|---|---|---|---|
+| Test and build runs | 791 | ~5,129,558 | ~131,722 | **97%** |
+| File slices | 1 | ~508 | ~283 | 44% |
+| System inspection | 1 | ~872 | ~687 | 21% |
+| Git questions | 14 | ~2,102 | ~2,222 | -6% |
+
+- **Test and build runs are where it pays.** Almost every real call was a test or build run.
+- **Git questions did not pay in real use.** Hydra's answers were slightly longer than the git output they came from, so Hydra no longer steers agents to the git head. It still answers git questions when asked.
+- Tokens are estimates (characters / 4) from Hydra's local ledger, which never leaves the machine. Updated 2026-12-09.
+
 ## Public benchmarks
 
 The same tests run on Hydra Nano v2 and on its base model, Qwen3.5-0.8B, with identical settings, so the difference is what Hydra's fine-tuning changed. Both run with thinking off, as Hydra uses them.
@@ -293,7 +309,7 @@ The same tests run on Hydra Nano v2 and on its base model, Qwen3.5-0.8B, with id
 | IFEval (prompt-level strict) | 54.16 | 53.79 |
 
 - **Function calling improved.** Hydra Nano picks the right function and arguments far more often than its base model: +25 points on non-live and +10 on live BFCL.
-- **It over-calls.** When no offered function fits, Hydra Nano still calls one, where the base model usually declines. Hydra's CLI never depends on this, because every head has a fixed menu and a code fallback, but check for it if you use the model with your own tools.
+- **It over-calls.** When no offered function fits, Hydra Nano still calls one, where the base model usually declines. Hydra's CLI never depends on this, because every head has a fixed menu and a code fallback, but check for it if you use the model with your own tools. The [optional adapter](#tool-calling-adapter-optional) fixes most of it.
 - **No general ability was lost.** MMLU, ARC, HellaSwag, GSM8K and IFEval are all within a point of the base model or above it. The strict GSM8K gain comes from following the `#### answer` format more reliably, not from better arithmetic.
 - **Multi-turn is weak for both.** Neither 0.8B model completes BFCL's multi-step tasks. Hydra makes one call per question.
 
@@ -304,16 +320,59 @@ How these were run:
 - **The base model** is `Qwen/Qwen3.5-0.8B` at revision `2fc06364`, loaded as the same 752,393,024-parameter text model. The vision tower is not used.
 - **Receipts.** Settings and every score are in [`evals/results/public/summary.json`](https://github.com/rahul05ranjan/hydra/blob/main/evals/results/public/summary.json).
 
+## Tool-calling adapter (optional)
+
+[`toolcall-adapter-v5/`](https://huggingface.co/rahul05ranjan/hydra-nano-git/tree/main/toolcall-adapter-v5) holds a rank-16 LoRA for Hydra Nano v2 that fixes most of the over-calling above: with it, the model declines far more often when no offered function fits. **Hydra does not use it.** Hydra's heads pick from fixed menus and never need a decline, and the adapter costs some Git accuracy. Use it only if you call the model with your own tools.
+
+BFCL v4, same server and settings, adapter at scale 1:
+
+| BFCL v4 | Hydra Nano v2 | v2 + adapter |
+|---|---|---|
+| **Irrelevance detection, live** (no call when no function fits, 884) | 27.60 | **60.97** |
+| **Irrelevance detection, non-live** (240) | 42.50 | **82.50** |
+| Live AST (simple, multiple, parallel, parallel multiple; 1,351) | 65.6 | 66.1 |
+| Live relevance detection (a call when one fits, 16) | 93.75 | 93.75 |
+| Non-live multiple AST (200) | 81.0* | **88.0** |
+| Non-live parallel AST (200) | **75.0*** | 59.5 |
+| Non-live parallel multiple AST (200) | **78.0*** | 71.0 |
+
+\* From the October run above. This run stopped before v2 reached these categories; the categories both runs finished agree to within one entry.
+
+- **Declining more than doubles**, and live call accuracy and relevance stay where they were.
+- **Parallel calls get worse.** Asking for several calls in one reply loses 15.5 points on non-live parallel and 7 on parallel multiple.
+- **Git gets slightly worse.** On Hydra's Git development sets, v2 plus the adapter scores 197/200, 779/800 and 799/800, against v2's 200, 800 and 800 with the same runner.
+- **Not measured:** multi-turn and non-live simple calls. The run stopped before reaching them.
+
+Run it with llama.cpp:
+
+```bash
+llama-server -m hydra-nano-git-Q8_0.gguf --lora-scaled toolcall-adapter-v5/hydra-nano-git-toolcall-v5-F16.gguf:1 \
+  --host 127.0.0.1 --port 8080 -c 8192
+```
+
+Run Hydra on a separate server without the adapter. llama.cpp's prompt cache can carry the adapter into later requests on the same server even when a request turns it off (seen on b11563: 6 of 15 replies changed), so one server should not serve both.
+
+With Transformers, `adapter_model.safetensors` is a PEFT adapter for this repository at revision `8129125f`: `PeftModel.from_pretrained(model, "rahul05ranjan/hydra-nano-git", subfolder="toolcall-adapter-v5")`.
+
+How it was made: LoRA rank 16, alpha 16, on the attention, MLP and linear-attention projections, 400 steps on Kaggle, starting from v2. The targets are written by GLM-5.3 (MIT-style licence) for questions from [glaive-function-calling-v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) (Apache-2.0), [hermes-function-calling-v1](https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1) (Apache-2.0) and [xlam-irrelevance-7.5k](https://huggingface.co/datasets/MadeAgents/xlam-irrelevance-7.5k) (CC-BY-4.0), and checked against those datasets' labels, alongside v2's own Git and chat replies. The adapter was recovered from the merged checkpoint: 99.99% of the change lies in rank 16. Scores are in [`toolcall-adapter-v5/bfcl-results.json`](https://huggingface.co/rahul05ranjan/hydra-nano-git/blob/main/toolcall-adapter-v5/bfcl-results.json). GGUF SHA-256 `0411381239a5f8f0d619526e151153c4eae283ce69e6e27a8237dea86c134074`.
+
 ## Quick start
 
 ### With Hydra (recommended)
 
-One command installs a pinned llama.cpp runtime, downloads this GGUF, verifies its SHA-256 and starts a local server on port 11435:
+One command installs a pinned llama.cpp runtime, downloads this GGUF, verifies its SHA-256, and sets up Hydra for each coding tool it finds (Claude Code, Codex, Cursor, Gemini CLI and others):
 
 ```bash
-npx --yes --package=github:rahul05ranjan/hydra hydra-install
-hydra ask --head git "which branch am I on and what is modified?"
+npx hydra-nano@latest
+```
+
+For the `hydra` command in your own terminal:
+
+```bash
+npm install -g hydra-nano
+hydra doctor
 hydra run -- npm test
+hydra ask --head git "which branch am I on and what is modified?"
 ```
 
 ### With llama.cpp
@@ -371,10 +430,10 @@ The GGUF was converted with llama.cpp `convert_hf_to_gguf.py` at commit `a05e58c
 
 ## Limitations
 
-- **Calls a tool when none fits.** On BFCL irrelevance detection it scores 42.5% (non-live) and 27.5% (live), against 76% for the base model. See [Public benchmarks](#public-benchmarks).
+- **Calls a tool when none fits.** On BFCL irrelevance detection it scores 42.5% (non-live) and 27.5% (live), against 76% for the base model. See [Public benchmarks](#public-benchmarks). The [optional adapter](#tool-calling-adapter-optional) raises these to 82.5% and 61.0% but weakens parallel calls.
 - **Test head.** Its held-out failures (25 of 1,000) are not inspected, so their causes are unknown. Read the raw log when a digest looks incomplete.
 - **OS evaluation is synthetic.** It tests planning and evidence on fixture outputs with the real secret guardrail. On macOS and Windows the memory probe does not yet report swap.
-- **Token savings are not proven.** In a 36-session trial on real repositories, Claude Opus used Hydra in 0 of 12 sessions where it was merely available. Forcing delegation used 72% more tokens on those source-extraction tasks. Hydra is a correctness-preserving offload path; it is not a proven way to save tokens.
+- **Savings depend on the work.** In real use, test and build runs kept 97% of their output out of the agent's context, but git questions saved nothing (see [In real use](#in-real-use)). In a controlled trial of 36 Claude Code sessions extracting functions from real source code, forcing that work through Hydra used 72% more tokens than the agent's own tools, so Hydra leaves source reading and search to the agent.
 - **Scope.** The model was trained for Git planning and evidence only. Its behavior on the other heads comes from Hydra's prompts and code. It is not a general assistant, and English is the only language tested.
 
 ## Intended use

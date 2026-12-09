@@ -100,15 +100,16 @@ These are 0.3.6 scores. On 0.3.5, Git scored 94.2% and OS 98.0% on wordings they
 Receipts: [model card](https://huggingface.co/rahul05ranjan/hydra-nano-git) and [`evals/results`](https://github.com/rahul05ranjan/hydra/tree/main/evals/results).
 
 <!-- usage-stats:begin (written by evals/usage/readme_stats.mjs) -->
-**In real use.** Since 2026-10-17, Hydra has handled **712 calls** in **29 coding sessions** across **5 projects** on the maintainer's machine. Of **~4,536,247 tokens** of command output, **~119,023** reached the agent: **97% kept out of context**.
+**In real use.** Since 2026-10-17, Hydra has handled **807 calls** in **39 coding sessions** across **5 projects** on the maintainer's machine. Of **~5,133,040 tokens** of command output, **~134,914** reached the agent: **97% kept out of context**.
 
 | Work | Calls | Output read locally | Reached the agent | Kept out |
 |---|---|---|---|---|
-| Test and build runs | 697 | ~4,533,637 | ~116,518 | **97%** |
+| Test and build runs | 791 | ~5,129,558 | ~131,722 | **97%** |
 | File slices | 1 | ~508 | ~283 | **44%** |
+| System inspection | 1 | ~872 | ~687 | **21%** |
 | Git questions | 14 | ~2,102 | ~2,222 | **-6%** |
 
-<sub>From Hydra's local ledger; tokens are estimates (characters / 4). Updated 2026-11-20.</sub>
+<sub>From Hydra's local ledger; tokens are estimates (characters / 4). Updated 2026-12-09.</sub>
 <!-- usage-stats:end -->
 
 **Where Hydra does not help, measured.** In a controlled trial of 36 Claude Code sessions extracting functions from real source code, forcing that work through Hydra used **72% more tokens** than the agent's own tools. So Hydra leaves source reading and search to the agent, and routes only the noisy work: test and build logs, git history, system inspection. Full method and numbers in [evaluations](https://github.com/rahul05ranjan/hydra/blob/main/docs/evaluations.md).

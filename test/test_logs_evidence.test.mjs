@@ -252,3 +252,37 @@ test('a short failure is labelled with its exit code only', async () => {
   const failed = await digest({ cmd: 'npm run typecheck -w @pr/api', out: 'src/a.ts(3,1): error TS2304: Cannot find name x.', exitCode: 2 }, () => assert.fail('no model call'));
   assert.equal(failed.text, '(exit 2)\nsrc/a.ts(3,1): error TS2304: Cannot find name x.');
 });
+
+test('a long value printed whole as one side of a diff keeps its first lines and the lines that hold the searched text', async () => {
+  // Vitest and Jest print the whole received string as "+" lines when a not.toContain or toEqual on a long string fails.
+  const guide = Array.from({ length: 60 }, (_, i) => i === 41
+    ? '+             headers: { Authorization: `Bearer ${env:GYAANSETU_API_KEY}` },'
+    : `+ Setup guide line ${i}: connect the agent over MCP and keep the key out of the project files.`);
+  const failure = (file, name, line) => [
+    ` FAIL  |worker| test/${file}.test.ts > ${name}`,
+    "AssertionError: expected 'Set up Gyaansetu, a web search API fo…' not to contain '${env:'",
+    '', '- Expected', '+ Received', '', '- ${env:', ...guide, '',
+    ` ❯ test/${file}.test.ts:${line}:49`,
+    `     ${line}|       expect(markdown).not.toContain("\${env:");`, '       |                                                 ^', ''];
+  const out = [...Array.from({ length: 20 }, (_, i) => ` ✓ test/ok-${i}.test.ts (4 tests) 3ms`),
+    ...failure('setup-prompt', 'Setup Prompts > never asks Cursor to read the key from the environment', 87),
+    ...failure('site-files', 'serves /agents.md with the real API base URL', 51),
+    ' Test Files  2 failed (2)', '      Tests  2 failed | 81 passed (83)'].join('\n');
+  const result = await digest({ cmd: 'npx vitest run', out, exitCode: 1 }, async () => cite(out, 'FAIL  |worker| test/setup-prompt'));
+  for (const kept of ['never asks Cursor to read the key', 'serves /agents.md', "not to contain '${env:'", 'test/setup-prompt.test.ts:87:49',
+    'test/site-files.test.ts:51:49', 'Setup guide line 0:', 'Bearer ${env:GYAANSETU_API_KEY}', 'Tests  2 failed | 81 passed (83)'])
+    assert.ok(result.text.includes(kept), `lost ${kept}`);
+  assert.ok(!result.text.includes('Setup guide line 30:'), 'the middle of the long value is withheld');
+  assert.match(result.text, /lines of long diff values withheld/);
+  assert.ok(result.text.length < out.length / 4, `${result.text.length} of ${out.length}`);
+});
+
+test('short diffs and diffs with both sides changed line by line are kept whole', async () => {
+  const pairs = Array.from({ length: 12 }, (_, i) => [`- total_${i}: ${i}`, `+ total_${i}: ${i + 1}`]).flat();
+  const out = [...Array.from({ length: 40 }, (_, i) => ` ✓ test/ok-${i}.test.ts (4 tests) 3ms`),
+    ' FAIL  test/totals.test.ts > totals', 'AssertionError: expected { …(12) } to deeply equal { …(12) }', '', '- Expected', '+ Received', '', ...pairs, '',
+    ' ❯ test/totals.test.ts:9:21', '      Tests  1 failed | 40 passed (41)'].join('\n');
+  const result = await digest({ cmd: 'npx vitest run', out, exitCode: 1 }, async () => ({ lines: [] }));
+  for (const line of pairs) assert.ok(result.text.includes(line), `lost ${line}`);
+  assert.doesNotMatch(result.text, /withheld/);
+});

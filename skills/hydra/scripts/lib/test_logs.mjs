@@ -172,6 +172,49 @@ export function collapseRepeats(text) {
   return { text: kept.join('\n'), shortened };
 }
 
+// A diff line as Vitest, Jest and difflib print them: "+ value", "- value", or a bare "+"/"-" for an empty line.
+const DIFF_LINE = /^\s*[-+](?:\s|$)/;
+const LONG_DIFF = 16;
+const DIFF_KEEP = 6;
+// A quoted value in an assertion message ("not to contain '${env:'"); a value cut short with an ellipsis is skipped.
+const QUOTED = /'([^'\n]{3,}?)'|"([^"\n]{3,}?)"/g;
+
+/** A long value printed whole as one side of a diff (Vitest and Jest print the entire received string as "+" lines
+ * when a not.toContain or a toEqual on a long string fails) keeps its first lines and every line holding text the
+ * failure names: a line of the other side when that side is short, or a quoted value in the assertion message just
+ * above. The rest is withheld and counted, so one long value cannot use up the budget meant for the other failures.
+ * Runs of at most LONG_DIFF lines, and runs whose two sides are both long, are a real line-by-line diff and stay whole. */
+export function trimLongDiffs(text) {
+  const lines = text.split('\n'), kept = [];
+  let withheld = 0;
+  for (let i = 0; i < lines.length;) {
+    if (!DIFF_LINE.test(bare(lines[i]))) { kept.push(lines[i]); i++; continue; }
+    let end = i;
+    while (end < lines.length && DIFF_LINE.test(bare(lines[end]))) end++;
+    const run = lines.slice(i, end);
+    const sign = line => bare(line).trimStart()[0];
+    const plus = run.filter(line => sign(line) === '+'), minus = run.filter(line => sign(line) === '-');
+    const longSide = plus.length > minus.length ? '+' : '-', shortSide = longSide === '+' ? minus : plus;
+    if (run.length <= LONG_DIFF || shortSide.length > DIFF_KEEP) { kept.push(...run); i = end; continue; }
+    const needles = shortSide.map(line => bare(line).trimStart().slice(1).trim()).filter(value => value.length >= 3);
+    for (const line of lines.slice(Math.max(0, i - 8), i)) {
+      for (const match of bare(line).matchAll(QUOTED)) {
+        const value = match[1] ?? match[2];
+        if (!value.endsWith('…')) needles.push(value);
+      }
+    }
+    let seen = 0;
+    for (const line of run) {
+      if (sign(line) !== longSide) { kept.push(line); continue; }
+      seen++;
+      if (seen <= DIFF_KEEP || needles.some(needle => line.includes(needle))) kept.push(line);
+      else withheld++;
+    }
+    i = end;
+  }
+  return { text: kept.join('\n'), withheld };
+}
+
 export async function digest({ cmd, out = '', err = '', exitCode = 0 }, chat) {
   const rawText = (out + (err ? (out ? '\n' : '') + err : '')).trimEnd();
   const rawChars = rawText.length;
@@ -202,8 +245,11 @@ export async function digest({ cmd, out = '', err = '', exitCode = 0 }, chat) {
   }
 
   // Failing tests or compiler errors: extract high-signal failure regions
-  const { text: failureText, shortened } = collapseRepeats(rawText);
-  const head = `$ ${label(cmd)} (exit ${exitCode})${shortened ? `\n(${shortened} repeated failure blocks shown by their first line only)` : ''}`;
+  const { text: collapsedText, shortened } = collapseRepeats(rawText);
+  const { text: failureText, withheld } = trimLongDiffs(collapsedText);
+  const head = `$ ${label(cmd)} (exit ${exitCode})` +
+    (shortened ? `\n(${shortened} repeated failure blocks shown by their first line only)` : '') +
+    (withheld ? `\n(${withheld} lines of long diff values withheld)` : '');
   const candidates = extractFailureCandidates(failureText);
   if (!candidates.length) {
     // Unknown runners commonly print setup first and the actual termination reason last.
